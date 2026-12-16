@@ -114,3 +114,4 @@ CLAUDE.md             Claude Code로 이어서 작업할 때의 규칙
 1. `data/projects/_template.json`을 복사해 `data/projects/<id>.json`으로 저장 (`id` 칸도 같은 값으로)
 2. `data/projects/index.json`의 `projects` 목록에 그 프로젝트 정보 한 줄 추가
 3. 2번을 빠뜨리면 목록에 나오지 않습니다. 어드민을 열면 '목록에 없는 파일'로 알려 주고 **목록에 추가** 버튼이 나옵니다.
+4. 
