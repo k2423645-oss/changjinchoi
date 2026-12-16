@@ -1,0 +1,25 @@
+/* 관리자 전용: 편집 버튼과 화면 편집 모드 (로그인하지 않은 방문자에게는 보이지 않음) */
+.edit-fab { position: fixed; right: 24px; bottom: 24px; z-index: 45; padding: 14px 22px; border: 0; border-radius: 999px; background: var(--ink); color: var(--bg); font: 700 15px/1 var(--font); cursor: pointer; box-shadow: 0 2px 0 rgba(0,0,0,.08); }
+.edit-fab:hover { background: #2a2a28; }
+.edit-fab:disabled { opacity: .6; cursor: progress; }
+
+body.editing { padding-bottom: 88px; }
+.ed { outline: 1px dashed #A3A39C; outline-offset: 4px; cursor: text; min-width: 2ch; display: inline-block; }
+p.ed, h1 .ed, h2.ed { display: block; }
+.ed:hover { outline-color: var(--ink); }
+.ed:focus { outline: 2px solid var(--accent); background: rgba(255,255,255,.5); }
+.ed:empty::before { content: attr(data-ph); color: #A3A39C; }
+.ed-ctl { float: right; }
+.ed-ctl button, .tag-x { border: 1px solid #C9C7BF; background: #fff; border-radius: 999px; padding: 4px 10px; font: 600 12px var(--font); color: #8A2A0A; cursor: pointer; }
+.tag-x { margin-left: 8px; padding: 0 7px; }
+.ed-add { margin-top: 12px; align-self: flex-start; border: 1px dashed #8A8984; background: transparent; border-radius: 999px; padding: 10px 18px; font: 700 14px var(--font); cursor: pointer; color: var(--ink); }
+.ed-add:hover { border-color: var(--ink); background: #fff; }
+.ed-img { all: unset; position: relative; display: block; cursor: pointer; }
+.ed-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.ed-img span { position: absolute; left: 16px; bottom: 16px; padding: 8px 14px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 700; font-size: 14px; }
+.ed-img:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.edit-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 46; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 16px 24px; background: var(--ink); color: var(--bg); font: 600 15px var(--font); }
+.edit-bar .btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.edit-bar button { border: 1px solid #5A5A56; background: transparent; color: var(--bg); border-radius: 999px; padding: 10px 18px; font: 700 14px var(--font); cursor: pointer; }
+.edit-bar button.primary { background: var(--accent); border-color: var(--accent); color: #141414; }
+.edit-bar button:disabled { opacity: .6; cursor: progress; }

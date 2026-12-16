@@ -1,0 +1,39 @@
+{
+  "id": "",
+  "published": false,
+  "featured": false,
+  "title": { "ko": "", "en": "" },
+  "summary": { "ko": "", "en": "" },
+  "category": "",
+  "year": "",
+  "tags": [],
+  "cover": "",
+  "meta": {
+    "client": { "ko": "AEYL MUSIC", "en": "AEYL MUSIC" },
+    "industry": { "ko": "", "en": "" },
+    "period": { "ko": "", "en": "" },
+    "role": { "ko": "", "en": "" },
+    "contribution": { "ko": "", "en": "" },
+    "platform": { "ko": "", "en": "" }
+  },
+  "statement": { "ko": "", "en": "" },
+  "challenge": { "ko": "", "en": "" },
+  "scope": [],
+  "responsibilities": [],
+  "solution": { "ko": "", "en": "" },
+  "results": [],
+  "boundary": { "ko": "", "en": "" },
+  "gallery": [],
+  "links": [],
+  "sectionsOff": [],
+  "sectionTitles": {
+    "challenge": { "ko": "문제", "en": "Challenge" },
+    "scope": { "ko": "업무 범위", "en": "Scope" },
+    "responsibilities": { "ko": "내가 내린 판단", "en": "Key decisions" },
+    "solution": { "ko": "해결", "en": "Solution" },
+    "results": { "ko": "결과", "en": "Results" },
+    "boundary": { "ko": "맡지 않은 일", "en": "Not my part" },
+    "gallery": { "ko": "현장 기록", "en": "Gallery" },
+    "links": { "ko": "링크", "en": "Links" }
+  }
+}
