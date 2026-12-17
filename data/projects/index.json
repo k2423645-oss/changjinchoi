@@ -4,12 +4,27 @@
       "id": "kbc-2025",
       "published": true,
       "featured": true,
-      "title": { "ko": "Korea Beatbox Championship 2025", "en": "Korea Beatbox Championship 2025" },
-      "summary": { "ko": "에일뮤직 자체 대회 IP. 예선 신청 150명, 관객 550명으로 키운 회차.", "en": "" },
+      "title": {
+        "ko": "Korea Beatbox Championship 2025",
+        "en": "Korea Beatbox Championship 2025"
+      },
+      "summary": {
+        "ko": "에일뮤직 자체 대회 IP. 예선 신청 150명, 관객 550명으로 키운 회차.",
+        "en": ""
+      },
       "category": "event",
       "year": "2025",
-      "tags": [{ "ko": "행사 운영", "en": "Event ops" }, { "ko": "예산", "en": "Budget" }],
-      "cover": ""
+      "tags": [
+        {
+          "ko": "행사 운영",
+          "en": "Event ops"
+        },
+        {
+          "ko": "예산",
+          "en": "Budget"
+        }
+      ],
+      "cover": "assets/uploads/kbc-2025/20261217123956-kbc-2025-photo-audience-group.jpg"
     }
   ]
 }

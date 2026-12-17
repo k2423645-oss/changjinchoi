@@ -2,54 +2,186 @@
   "id": "kbc-2025",
   "published": true,
   "featured": true,
-  "title": { "ko": "Korea Beatbox Championship 2025", "en": "Korea Beatbox Championship 2025" },
-  "summary": { "ko": "에일뮤직 자체 대회 IP. 예선 신청 150명, 관객 550명으로 키운 회차.", "en": "" },
+  "title": {
+    "ko": "Korea Beatbox Championship 2025",
+    "en": "Korea Beatbox Championship 2025"
+  },
+  "summary": {
+    "ko": "에일뮤직 자체 대회 IP. 예선 신청 150명, 관객 550명으로 키운 회차.",
+    "en": ""
+  },
   "category": "event",
   "year": "2025",
-  "tags": [{ "ko": "행사 운영", "en": "Event ops" }, { "ko": "예산", "en": "Budget" }],
-  "cover": "",
+  "tags": [
+    {
+      "ko": "행사 운영",
+      "en": "Event ops"
+    },
+    {
+      "ko": "예산",
+      "en": "Budget"
+    }
+  ],
+  "cover": "assets/uploads/kbc-2025/20261217123956-kbc-2025-photo-audience-group.jpg",
   "meta": {
-    "client": { "ko": "AEYL MUSIC (자체 IP)", "en": "AEYL MUSIC (own IP)" },
-    "industry": { "ko": "행사·대회 운영", "en": "" },
-    "period": { "ko": "2025.02 — 2025.09 (본 대회 2025.08.09, 무신사 개러지)", "en": "" },
-    "role": { "ko": "대회 운영 PM", "en": "Competition operations PM" },
-    "contribution": { "ko": "예산 편성·집행 80% · 대관·출연 계약 90% · 큐시트·현장 운영 70% · 스폰서 조율 90%", "en": "" },
-    "platform": { "ko": "", "en": "" }
+    "client": {
+      "ko": "AEYL MUSIC (자체 IP)",
+      "en": "AEYL MUSIC (own IP)"
+    },
+    "industry": {
+      "ko": "행사·대회 운영",
+      "en": ""
+    },
+    "period": {
+      "ko": "2025.02 — 2025.09 (본 대회 2025.08.09, 무신사 개러지)",
+      "en": ""
+    },
+    "role": {
+      "ko": "대회 운영 PM",
+      "en": "Competition operations PM"
+    },
+    "contribution": {
+      "ko": "예산 편성·집행 80% · 대관·출연 계약 90% · 큐시트·현장 운영 70% · 스폰서 조율 90%",
+      "en": ""
+    },
+    "platform": {
+      "ko": "",
+      "en": ""
+    }
   },
-  "statement": { "ko": "예선 신청 150명, 관객 550명. 예산이 넘쳤을 때는 산출물부터 다시 정했습니다.", "en": "" },
-  "challenge": { "ko": "2024년 회차는 참가자 50명, 관객 200명 규모였습니다. 2025년은 본선 20명 포맷을 그대로 지키면서 관객과 예산을 키워야 했고, 준비 도중 예산이 약 200만 원 초과 집행됐습니다.", "en": "" },
+  "statement": {
+    "ko": "예선 신청 150명, 관객 550명. 예산이 넘쳤을 때는 산출물부터 다시 정했습니다.",
+    "en": ""
+  },
+  "challenge": {
+    "ko": "2024년 회차는 참가자 50명, 관객 200명 규모였습니다. 2025년은 본선 20명 포맷을 그대로 지키면서 관객과 예산을 키워야 했고, 준비 도중 예산이 약 200만 원 초과 집행됐습니다.",
+    "en": ""
+  },
   "scope": [
-    { "ko": "예산 편성·집행", "en": "" },
-    { "ko": "대관·출연 계약", "en": "" },
-    { "ko": "참가 접수·대회 룰·티켓", "en": "" },
-    { "ko": "큐시트·현장 운영", "en": "" },
-    { "ko": "사후 콘텐츠 공개", "en": "" }
+    {
+      "ko": "예산 편성·집행",
+      "en": ""
+    },
+    {
+      "ko": "대관·출연 계약",
+      "en": ""
+    },
+    {
+      "ko": "참가 접수·대회 룰·티켓",
+      "en": ""
+    },
+    {
+      "ko": "큐시트·현장 운영",
+      "en": ""
+    },
+    {
+      "ko": "사후 콘텐츠 공개",
+      "en": ""
+    }
   ],
   "responsibilities": [
-    { "ko": "사진 외주를 없애고, 필수 산출물(썸네일·공식 사진)만 내부에서 촬영", "en": "" },
-    { "ko": "예선 결과는 심사위원 순위 합산, 동률 기준을 미리 정해 둠", "en": "" },
-    { "ko": "MBC 「전지적 참견 시점」 제작진과 현장 촬영을 직접 협의", "en": "" },
-    { "ko": "킥오프 2월, 사후 콘텐츠 업로드 9월로 마감 시점을 고정", "en": "" }
+    {
+      "ko": "사진 외주를 없애고, 필수 산출물(썸네일·공식 사진)만 내부에서 촬영",
+      "en": ""
+    },
+    {
+      "ko": "예선 결과는 심사위원 순위 합산, 동률 기준을 미리 정해 둠",
+      "en": ""
+    },
+    {
+      "ko": "MBC 「전지적 참견 시점」 제작진과 현장 촬영을 직접 협의",
+      "en": ""
+    },
+    {
+      "ko": "킥오프 2월, 사후 콘텐츠 업로드 9월로 마감 시점을 고정",
+      "en": ""
+    }
   ],
-  "solution": { "ko": "", "en": "" },
+  "solution": {
+    "ko": "",
+    "en": ""
+  },
   "results": [
-    { "value": { "ko": "150명", "en": "150" }, "label": { "ko": "예선 신청, 본선 20명 진출", "en": "" } },
-    { "value": { "ko": "550명", "en": "550" }, "label": { "ko": "관객 (전년 200명), 티켓 450매", "en": "" } },
-    { "value": { "ko": "1,300만", "en": "13M" }, "label": { "ko": "대회 콘텐츠 누적 조회", "en": "" } },
-    { "value": { "ko": "MBC", "en": "MBC" }, "label": { "ko": "「전지적 참견 시점」 현장 방송", "en": "" } }
+    {
+      "value": {
+        "ko": "150명",
+        "en": "150"
+      },
+      "label": {
+        "ko": "예선 신청, 본선 20명 진출",
+        "en": ""
+      }
+    },
+    {
+      "value": {
+        "ko": "550명",
+        "en": "550"
+      },
+      "label": {
+        "ko": "관객 (전년 200명), 티켓 450매",
+        "en": ""
+      }
+    },
+    {
+      "value": {
+        "ko": "1,300만",
+        "en": "13M"
+      },
+      "label": {
+        "ko": "대회 콘텐츠 누적 조회",
+        "en": ""
+      }
+    },
+    {
+      "value": {
+        "ko": "MBC",
+        "en": "MBC"
+      },
+      "label": {
+        "ko": "「전지적 참견 시점」 현장 방송",
+        "en": ""
+      }
+    }
   ],
-  "boundary": { "ko": "", "en": "" },
+  "boundary": {
+    "ko": "",
+    "en": ""
+  },
   "gallery": [],
   "links": [],
   "sectionsOff": [],
   "sectionTitles": {
-    "challenge": { "ko": "", "en": "" },
-    "scope": { "ko": "", "en": "" },
-    "responsibilities": { "ko": "", "en": "" },
-    "solution": { "ko": "", "en": "" },
-    "results": { "ko": "", "en": "" },
-    "boundary": { "ko": "", "en": "" },
-    "gallery": { "ko": "", "en": "" },
-    "links": { "ko": "", "en": "" }
+    "challenge": {
+      "ko": "",
+      "en": ""
+    },
+    "scope": {
+      "ko": "",
+      "en": ""
+    },
+    "responsibilities": {
+      "ko": "",
+      "en": ""
+    },
+    "solution": {
+      "ko": "",
+      "en": ""
+    },
+    "results": {
+      "ko": "",
+      "en": ""
+    },
+    "boundary": {
+      "ko": "",
+      "en": ""
+    },
+    "gallery": {
+      "ko": "",
+      "en": ""
+    },
+    "links": {
+      "ko": "",
+      "en": ""
+    }
   }
 }
