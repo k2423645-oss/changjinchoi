@@ -100,7 +100,9 @@ function lightbox(main) {
 async function main() {
   try {
     const id = new URLSearchParams(location.search).get('id') || '';
-    const [site, index, tpl] = await Promise.all([loadSite(), loadIndex(), loadTemplate()]);
+    const FALLBACK_TPL = { sectionTitles: { challenge: { ko: '문제', en: 'Challenge' }, scope: { ko: '업무 범위', en: 'Scope' }, responsibilities: { ko: '내가 내린 판단', en: 'Key decisions' }, solution: { ko: '해결', en: 'Solution' }, results: { ko: '결과', en: 'Results' }, boundary: { ko: '맡지 않은 일', en: 'Not my part' }, gallery: { ko: '현장 기록', en: 'Gallery' }, links: { ko: '링크', en: 'Links' } } };
+    // 기본값 파일(_template.json)을 못 읽어도 페이지는 기본 섹션 제목으로 그림 (.nojekyll 누락 대비)
+    const [site, index, tpl] = await Promise.all([loadSite(), loadIndex(), loadTemplate().catch((e) => { console.warn(e); return FALLBACK_TPL; })]);
     getLang(site);
     document.documentElement.lang = getLang();
     applyTheme(site);
