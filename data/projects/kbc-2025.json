@@ -22,7 +22,7 @@
       "en": "Budget"
     }
   ],
-  "cover": "assets/uploads/kbc-2025/20261217123956-kbc-2025-photo-audience-group.jpg",
+  "cover": "assets/uploads/kbc-2025/20261218072331-kbc-2025-photo-audience-group-1920-1080.jpg",
   "meta": {
     "client": {
       "ko": "AEYL MUSIC (자체 IP)",
@@ -147,8 +147,25 @@
     "ko": "",
     "en": ""
   },
-  "gallery": [],
-  "links": [],
+  "gallery": [
+    {
+      "src": "assets/uploads/kbc-2025/20261218073102-kbc-2025-photo-audience-group-1920-1080.jpg",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "",
+        "en": ""
+      }
+    }
+  ],
+  "links": [
+    {
+      "label": {
+        "ko": "행사 하이라이트",
+        "en": "Official Highlight"
+      },
+      "url": "https://youtu.be/QMswwTPIUy8"
+    }
+  ],
   "sectionsOff": [],
   "sectionTitles": {
     "challenge": {
