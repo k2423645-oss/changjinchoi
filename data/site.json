@@ -1,45 +1,89 @@
 {
   "meta": {
-    "siteTitle": { "ko": "최창진 포트폴리오", "en": "Changjin Choi — Portfolio" },
-    "description": { "ko": "채널을 키우고, 무대를 열고, 반복되는 일은 도구로 바꿉니다. 최창진의 포트폴리오.", "en": "I grow channels, open stages, and turn repeated work into tools. Portfolio of Changjin Choi." },
+    "siteTitle": {
+      "ko": "최창진 포트폴리오",
+      "en": "Changjin Choi — Portfolio"
+    },
+    "description": {
+      "ko": "채널을 키우고, 무대를 열고, 반복되는 일은 도구로 바꿉니다. 최창진의 포트폴리오.",
+      "en": "I grow channels, open stages, and turn repeated work into tools. Portfolio of Changjin Choi."
+    },
     "accent": "#F0501A",
     "defaultLang": "ko",
     "showLangToggle": true
   },
   "profile": {
-    "name": { "ko": "최창진", "en": "Changjin Choi" },
-    "subtitle": { "ko": "CONTENT · EVENTS · OPERATIONS", "en": "CONTENT · EVENTS · OPERATIONS" },
+    "name": {
+      "ko": "최창진",
+      "en": "Changjin Choi"
+    },
+    "subtitle": {
+      "ko": "CONTENT · EVENTS · OPERATIONS",
+      "en": "CONTENT · EVENTS · OPERATIONS"
+    },
     "photo": "assets/img/profile.jpg",
     "logo": "assets/img/logo-black.png",
     "logoWhite": "assets/img/logo-white.png",
     "email": "k2423645@gmail.com",
-    "location": { "ko": "대한민국", "en": "South Korea" },
-    "languages": { "ko": "한국어 · 영문 문서 작업", "en": "Korean · English for documents" }
+    "location": {
+      "ko": "대한민국",
+      "en": "South Korea"
+    },
+    "languages": {
+      "ko": "한국어 · 영문 문서 작업",
+      "en": "Korean · English for documents"
+    }
   },
   "about": {
     "headline": {
-      "ko": "채널을 키우고, 무대를 열고,\n반복되는 일은 도구로 바꿉니다.",
+      "ko": "팀이 함께 완주하도록 조율하는 페이스메이커",
       "en": ""
     },
     "body": [
       {
-        "ko": "넉다운 엔터테인먼트와 에일뮤직에서 6년 8개월 동안 아티스트 채널, 자체 대회 IP, 음원 발매, 공연 섭외 대응을 함께 맡아 운영했습니다.",
+        "ko": "저는 팀의 호흡과 속도를 맞춰 함께 완주하게 만드는 페이스메이커입니다. 목표가 정해지면 무엇부터 할지 순서를 세우고, 결승선까지 속도를 조절하며 앞에서 함께 뜁니다.",
         "en": ""
       },
       {
-        "ko": "BEATPELLA HOUSE 유튜브는 '비트박스는 짧은 시간에 임팩트를 보여준다'는 판단으로 쇼츠 중심 전략을 세웠고, 구독 767만 채널이 됐습니다. Korea Beatbox Championship은 2022년부터 4회를 운영했습니다.",
+        "ko": "프로젝트 매니저로 일하며 SNS 운영, 공연·앨범 기획, 아티스트 매니지먼트 등 다양한 프로젝트를 이끌었습니다. 창업 초기 조직이 4명에서 14명으로 성장하는 과정을 함께 하며, 성과는 구성원의 강점이 하나로 모일 때 만들어진다는 것을 배웠습니다.",
         "en": ""
       },
       {
-        "ko": "반복되는 운영은 도구로 바꿉니다. 발매 메타데이터를 유통사 입고 전에 검사하는 '릴리즈 프리플라이트'를 직접 만들었습니다.",
+        "ko": "저는 한정된 시간 안에 우선순위를 세우고, 팀원들이 목표에 집중해 역량을 발휘하도록 이끄는 것이 프로젝트 매니저의 핵심 역할이라고 생각합니다. 이 원칙을 실무의 기준으로 삼아 팀의 힘을 하나로 모으고, 목표를 끝내 성과로 증명하는 프로젝트 매니저가 되겠습니다.",
         "en": ""
       }
     ],
     "stats": [
-      { "value": { "ko": "767만", "en": "7.67M" }, "label": { "ko": "BEATPELLA HOUSE 유튜브 구독", "en": "" } },
-      { "value": { "ko": "550명", "en": "550" }, "label": { "ko": "KBC 2025 관객 (전년 200명)", "en": "" } },
-      { "value": { "ko": "197건", "en": "197" }, "label": { "ko": "직접 처리한 앨범 발매", "en": "" } },
-      { "value": { "ko": "21개", "en": "21" }, "label": { "ko": "릴리즈 프리플라이트 검사 규칙", "en": "" } }
+      {
+        "value": {
+          "ko": "767만",
+          "en": "7.67M"
+        },
+        "label": {
+          "ko": "BEATPELLA HOUSE 유튜브 구독",
+          "en": ""
+        }
+      },
+      {
+        "value": {
+          "ko": "550명",
+          "en": "550"
+        },
+        "label": {
+          "ko": "KBC 2025 관객 (전년 200명)",
+          "en": ""
+        }
+      },
+      {
+        "value": {
+          "ko": "197건",
+          "en": "197"
+        },
+        "label": {
+          "ko": "직접 처리한 앨범 발매",
+          "en": ""
+        }
+      }
     ],
     "quote": {
       "ko": "숫자를 매주 보고, 다음 주에 할 일을 바꿉니다.\n운영은 그 반복이라고 생각합니다.",
@@ -48,60 +92,182 @@
     "career": [
       {
         "period": "2021.05 — 2026.06",
-        "title": { "ko": "PM", "en": "Project Manager" },
-        "org": { "ko": "AEYL MUSIC (에일뮤직) · 사업팀", "en": "AEYL MUSIC · Business Team" },
-        "desc": { "ko": "아티스트 채널 운영, Korea Beatbox Championship, 음원 발매, 공연 섭외 대응, 브랜드·아티스트 협업 콘텐츠 실행.", "en": "" }
+        "title": {
+          "ko": "PM",
+          "en": "Project Manager"
+        },
+        "org": {
+          "ko": "AEYL MUSIC (에일뮤직) · 사업팀",
+          "en": "AEYL MUSIC · Business Team"
+        },
+        "desc": {
+          "ko": "아티스트 채널 운영, Korea Beatbox Championship, 음원 발매, 공연 섭외 대응, 브랜드·아티스트 협업 콘텐츠 실행.",
+          "en": ""
+        }
       },
       {
         "period": "2019.10 — 2021.04",
-        "title": { "ko": "PM", "en": "Project Manager" },
-        "org": { "ko": "넉다운 엔터테인먼트 · 콘텐츠팀", "en": "Knockdown Entertainment · Content Team" },
-        "desc": { "ko": "Hiss 틱톡 진출 제안·운영, CLASS101 온라인 클래스 론칭.", "en": "" }
+        "title": {
+          "ko": "PM",
+          "en": "Project Manager"
+        },
+        "org": {
+          "ko": "넉다운 엔터테인먼트 · 콘텐츠팀",
+          "en": "Knockdown Entertainment · Content Team"
+        },
+        "desc": {
+          "ko": "Hiss 틱톡 진출 제안·운영, CLASS101 온라인 클래스 론칭.",
+          "en": ""
+        }
       },
       {
         "period": "2017.04 — 현재",
-        "title": { "ko": "비트박스 매거진", "en": "Beatbox Magazine" },
-        "org": { "ko": "개인 프로젝트 · 블로그", "en": "Personal project · Blog" },
-        "desc": { "ko": "직접 운영하는 비트박스 블로그. 글 400개 이상.", "en": "" }
+        "title": {
+          "ko": "비트박스 매거진",
+          "en": "Beatbox Magazine"
+        },
+        "org": {
+          "ko": "개인 프로젝트 · 블로그",
+          "en": "Personal project · Blog"
+        },
+        "desc": {
+          "ko": "직접 운영하는 비트박스 블로그. 글 400개 이상.",
+          "en": ""
+        }
       }
     ],
     "education": [
-      { "period": "2012.02 — 2018.02", "title": { "ko": "컴퓨터정보과 졸업", "en": "Computer Information" }, "org": { "ko": "인하공업전문대학", "en": "Inha Technical College" } }
+      {
+        "period": "2012.02 — 2018.02",
+        "title": {
+          "ko": "컴퓨터정보과 졸업",
+          "en": "Computer Information"
+        },
+        "org": {
+          "ko": "인하공업전문대학",
+          "en": "Inha Technical College"
+        }
+      }
     ],
     "certificates": [
-      { "title": { "ko": "정보처리산업기사", "en": "Industrial Engineer Information Processing" }, "org": { "ko": "한국산업인력공단", "en": "HRD Korea" } }
+      {
+        "title": {
+          "ko": "정보처리산업기사",
+          "en": "Industrial Engineer Information Processing"
+        },
+        "org": {
+          "ko": "한국산업인력공단",
+          "en": "HRD Korea"
+        }
+      }
     ],
     "skills": [
-      { "ko": "채널 운영·성과 분석", "en": "" },
-      { "ko": "행사·대회 운영", "en": "" },
-      { "ko": "음원 발매 운영", "en": "" },
-      { "ko": "예산 편성·집행", "en": "" },
-      { "ko": "업무 도구 제작", "en": "" },
-      { "ko": "AI 활용 업무 자동화", "en": "" }
+      {
+        "ko": "채널 운영·성과 분석",
+        "en": ""
+      },
+      {
+        "ko": "행사·대회 운영",
+        "en": ""
+      },
+      {
+        "ko": "음원 발매 운영",
+        "en": ""
+      },
+      {
+        "ko": "예산 편성·집행",
+        "en": ""
+      },
+      {
+        "ko": "업무 도구 제작",
+        "en": ""
+      },
+      {
+        "ko": "AI 활용 업무 자동화",
+        "en": ""
+      }
     ],
     "sideProjects": [
-      { "title": { "ko": "비트박스 매거진 블로그", "en": "" }, "desc": { "ko": "2017년부터 직접 운영. 글 400개 이상.", "en": "" }, "url": "https://blog.naver.com/beatboxkorea" }
+      {
+        "title": {
+          "ko": "비트박스 매거진 블로그",
+          "en": ""
+        },
+        "desc": {
+          "ko": "2017년부터 직접 운영. 글 400개 이상.",
+          "en": ""
+        },
+        "url": "https://blog.naver.com/beatboxkorea"
+      }
     ],
     "sectionTitles": {
-      "intro": { "ko": "", "en": "" },
-      "education": { "ko": "학력·자격", "en": "Education" },
-      "skills": { "ko": "SKILLS", "en": "SKILLS" },
-      "sideProjects": { "ko": "SIDE PROJECTS", "en": "SIDE PROJECTS" },
-      "featured": { "ko": "SELECTED WORKS", "en": "SELECTED WORKS" }
+      "intro": {
+        "ko": "",
+        "en": ""
+      },
+      "education": {
+        "ko": "학력·자격",
+        "en": "Education"
+      },
+      "skills": {
+        "ko": "SKILLS",
+        "en": "SKILLS"
+      },
+      "sideProjects": {
+        "ko": "SIDE PROJECTS",
+        "en": "SIDE PROJECTS"
+      },
+      "featured": {
+        "ko": "SELECTED WORKS",
+        "en": "SELECTED WORKS"
+      }
     }
   },
   "work": {
-    "headline": { "ko": "WORKS", "en": "WORKS" },
+    "headline": {
+      "ko": "WORKS",
+      "en": "WORKS"
+    },
     "intro": {
       "ko": "채널, 대회, 발매, 도구. 프로젝트마다 맡은 범위와 내린 판단, 남은 숫자를 함께 적었습니다.",
       "en": ""
     },
     "categories": [
-      { "id": "content", "label": { "ko": "콘텐츠·채널", "en": "Content" } },
-      { "id": "event", "label": { "ko": "행사·공연", "en": "Events" } },
-      { "id": "release", "label": { "ko": "음원 발매", "en": "Releases" } },
-      { "id": "partnership", "label": { "ko": "협업·대외", "en": "Partnerships" } },
-      { "id": "tool", "label": { "ko": "도구·자동화", "en": "Tools" } }
+      {
+        "id": "content",
+        "label": {
+          "ko": "콘텐츠·채널",
+          "en": "Content"
+        }
+      },
+      {
+        "id": "event",
+        "label": {
+          "ko": "행사·공연",
+          "en": "Events"
+        }
+      },
+      {
+        "id": "release",
+        "label": {
+          "ko": "음원 발매",
+          "en": "Releases"
+        }
+      },
+      {
+        "id": "partnership",
+        "label": {
+          "ko": "협업·대외",
+          "en": "Partnerships"
+        }
+      },
+      {
+        "id": "tool",
+        "label": {
+          "ko": "도구·자동화",
+          "en": "Tools"
+        }
+      }
     ]
   }
 }
