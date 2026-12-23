@@ -20,7 +20,14 @@ export function renderProject(p, tpl, site, index) {
   const results = (p.results || []).filter(r => has(r.value) || has(r.label));
   const gl = (p.gallery || []).filter(g => g.src && g.orientation !== 'portrait');
   const gp = (p.gallery || []).filter(g => g.src && g.orientation === 'portrait');
-  const fig = (g) => `<figure><img src="${esc(g.src)}" alt="${esc(t(g.caption) || t(p.title))}" loading="lazy" data-zoom>${has(g.caption) ? `<figcaption>${esc(t(g.caption))}</figcaption>` : ''}</figure>`;
+  // 영상 링크가 있는 사진은 누르면 새 탭에서 영상이 열리고, 없으면 크게 보기
+  const media = (g) => {
+    const url = safeUrl(g.video);
+    const link = /^https?:/i.test(url);
+    const img = `<img src="${esc(g.src)}" alt="${esc((t(g.caption) || t(p.title)) + (link ? (en ? ' — watch video' : ' — 영상 보기') : ''))}" loading="lazy"${link ? '' : ' data-zoom'}>`;
+    return link ? `<a class="g-link" href="${esc(url)}" target="_blank" rel="noopener">${img}</a>` : img;
+  };
+  const fig = (g) => `<figure>${media(g)}${has(g.caption) ? `<figcaption>${esc(t(g.caption))}</figcaption>` : ''}</figure>`;
   const links = (p.links || []).filter(l => safeUrl(l.url));
 
   const vis = visibleProjects(index);

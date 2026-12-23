@@ -331,10 +331,11 @@ function projectForm(p, { isTemplate = false, isNew = false, key } = {}) {
   out.push(sectionBlock(p, 'solution', '해결', field('내용', i18nInput(p, 'solution', { area: true })), opt));
   out.push(sectionBlock(p, 'results', '결과', listInput(p, 'results', (arr, i) => h('div', { class: 'group' }, field('숫자', i18nInput(arr[i], 'value', { ph: '150명' })), field('설명', i18nInput(arr[i], 'label'))), () => ({ value: I(), label: I() }), { addLabel: '결과' }), opt));
   out.push(sectionBlock(p, 'boundary', '맡지 않은 일', field('내용', i18nInput(p, 'boundary', { area: true })), opt));
-  out.push(sectionBlock(p, 'gallery', '현장 기록 (사진)', listInput(p, 'gallery', (arr, i) => h('div', { class: 'group' },
+  out.push(sectionBlock(p, 'gallery', '현장 기록 (사진·영상)', listInput(p, 'gallery', (arr, i) => h('div', { class: 'group' },
     field('이미지', imageInput(arr[i], 'src', folder)),
     field('방향', selectInput(arr[i], 'orientation', [{ value: 'landscape', label: '가로 (2개씩)' }, { value: 'portrait', label: '세로 · 쇼츠 캡처 (4개씩)' }])),
-    field('캡션', i18nInput(arr[i], 'caption'))), () => ({ src: '', orientation: 'landscape', caption: I() }), { addLabel: '사진' }), opt));
+    field('영상 링크 (선택)', textInput(arr[i], 'video', { ph: 'https://youtu.be/…' }), '유튜브 주소를 넣으면 사진을 눌렀을 때 새 탭에서 영상이 열립니다. 비우면 사진 크게 보기로 동작합니다.'),
+    field('캡션', i18nInput(arr[i], 'caption'))), () => ({ src: '', orientation: 'landscape', video: '', caption: I() }), { addLabel: '사진' }), opt));
   out.push(sectionBlock(p, 'links', '링크', listInput(p, 'links', (arr, i) => h('div', { class: 'group' }, field('버튼 이름', i18nInput(arr[i], 'label', { ph: '대회 영상 보기' })), field('주소', textInput(arr[i], 'url', { ph: 'https://…' }))), () => ({ label: I(), url: '' }), { addLabel: '링크' }), opt));
   return out;
 }
