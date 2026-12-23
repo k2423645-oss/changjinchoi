@@ -63,7 +63,7 @@ async function main() {
       if (!row || !row.dataset.cover) { float.classList.remove('on'); return; }
       if (!float.src.endsWith(row.dataset.cover)) float.src = row.dataset.cover;
       float.style.left = (e.clientX + 24) + 'px';
-      float.style.top = (e.clientY - 100) + 'px';
+      float.style.top = (e.clientY - 80) + 'px';
       float.classList.add('on');
     });
     list.addEventListener('mouseleave', () => float.classList.remove('on'));

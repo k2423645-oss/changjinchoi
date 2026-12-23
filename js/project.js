@@ -62,7 +62,7 @@ export function renderProject(p, tpl, site, index) {
   ${on('results') && results.length ? `
   <section class="wrap p-block reveal">
     <h2 class="k-label">${esc(title('results'))}</h2>
-    <div class="results">${results.map((r, k) => `<div class="r"><p class="n">${String(k + 1).padStart(2, '0')}</p><p class="v">${esc(t(r.value))}</p><p class="l">${esc(t(r.label))}</p></div>`).join('')}</div>
+    <div class="results">${results.map((r, k) => `<div class="r"><p class="n">${String(k + 1).padStart(2, '0')}</p><p class="v${t(r.value).trim().length > 7 ? ' long' : ''}">${esc(t(r.value))}</p><p class="l">${esc(t(r.label))}</p></div>`).join('')}</div>
   </section>` : ''}
 
   ${on('boundary') && has(p.boundary) ? `<section class="wrap p-sec reveal"><h2 class="k-label">${esc(title('boundary'))}</h2><p class="txt">${esc(t(p.boundary))}</p></section>` : ''}
