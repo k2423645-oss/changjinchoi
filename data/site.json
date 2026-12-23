@@ -21,7 +21,7 @@
       "ko": "CONTENT · EVENTS · OPERATIONS",
       "en": "CONTENT · EVENTS · OPERATIONS"
     },
-    "photo": "assets/img/profile.jpg",
+    "photo": "assets/uploads/about/20261223062555-image.jpg",
     "logo": "assets/img/logo-black.png",
     "logoWhite": "assets/img/logo-white.png",
     "email": "k2423645@gmail.com",
@@ -112,7 +112,7 @@
           "en": "Project Manager"
         },
         "org": {
-          "ko": "넉다운 엔터테인먼트 · 콘텐츠팀",
+          "ko": "넉다운엔터테인먼트 · 콘텐츠팀",
           "en": "Knockdown Entertainment · Content Team"
         },
         "desc": {
@@ -151,7 +151,7 @@
           "en": ""
         },
         "org": {
-          "ko": "경찰청",
+          "ko": "",
           "en": ""
         }
       }
