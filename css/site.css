@@ -149,6 +149,8 @@ p, h1, h2, h3 { margin: 0; }
 .gallery-l figure, .gallery-p figure { margin: 0; }
 .gallery-l img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; cursor: zoom-in; }
 .gallery-p img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; cursor: zoom-in; }
+.g-link { display: block; }
+.g-link img { cursor: pointer; }
 figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
 .links { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn-pill { padding: 12px 20px; border: 1px solid var(--ink); border-radius: 999px; font-weight: 700; font-size: 15px; }
