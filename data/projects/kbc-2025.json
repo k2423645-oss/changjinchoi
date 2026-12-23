@@ -145,12 +145,13 @@
   },
   "gallery": [
     {
-      "src": "assets/uploads/kbc-2025/20261218073102-kbc-2025-photo-audience-group-1920-1080.jpg",
+      "src": "https://img.youtube.com/vi/QMswwTPIUy8/maxresdefault.jpg",
       "orientation": "landscape",
       "caption": {
-        "ko": "",
+        "ko": "KBC25 Official Highlight",
         "en": ""
-      }
+      },
+      "video": "https://www.youtube.com/watch?v=QMswwTPIUy8"
     }
   ],
   "links": [
@@ -189,8 +190,8 @@
       "en": ""
     },
     "gallery": {
-      "ko": "",
-      "en": ""
+      "ko": "콘텐츠",
+      "en": "Contents"
     },
     "links": {
       "ko": "",
