@@ -2,6 +2,7 @@
 import { loadSite, loadIndex, getLang, t, has, esc, safeUrl, applyTheme, setMeta, renderHeader, renderFooter, previewBar, adminButton, reveal, fail, visibleProjects } from './common.js';
 
 let SITE = null, INDEX = null;
+const CTA_DEFAULT = { ko: '함께 일해 볼까요?', en: 'Let’s work together' };
 
 // 편집 가능한 글자 조각. edit=true면 data-edit 속성이 붙어 화면에서 바로 고칠 수 있음
 function ed(path, value, { tag = 'span', cls = '', plain = false, ph = '' } = {}, edit) {
@@ -40,7 +41,25 @@ export function renderAbout(site, index, edit = false) {
           ${showIf(has(c.desc)) ? ed(`about.career.${i}.desc`, c.desc, { tag: 'p', cls: 'desc', ph: '한 줄 설명' }, edit) : ''}
         </div>`).join('')}
       ${addBtn('about.career', '경력', edit)}
-      ${p.email && !edit ? `<a class="mail-link" href="mailto:${esc(p.email)}">${getLang() === 'en' ? 'Send an email' : '메일 보내기'} ↗</a>` : ''}
+      ${p.email || edit ? (edit
+        ? `<p class="mail-link">${ed('profile.cta', p.cta, { ph: CTA_DEFAULT.ko }, edit)} ↗</p>`
+        : `<a class="mail-link" href="mailto:${esc(p.email)}">${esc(t(p.cta) || CTA_DEFAULT[getLang()] || CTA_DEFAULT.ko)} <span aria-hidden="true">↗</span></a>`) : ''}
+      <div class="mini-info reveal">
+        <div>
+          ${ed('about.sectionTitles.education', st.education, { tag: 'h2', cls: 'mini-h', ph: '학력·자격' }, edit)}
+          ${(a.education || []).map((e, i) => `<div class="mini-item">${listBtns('about.education', i, edit)}${ed(`about.education.${i}.period`, e.period, { tag: 'p', cls: 'label', plain: true, ph: '기간' }, edit)}${ed(`about.education.${i}.title`, e.title, { tag: 'p', cls: 'title', ph: '학교·전공' }, edit)}${ed(`about.education.${i}.org`, e.org, { tag: 'p', cls: 'org', ph: '기관' }, edit)}</div>`).join('')}
+          ${addBtn('about.education', '학력', edit)}
+          ${(a.certificates || []).map((c, i) => `<div class="mini-item">${listBtns('about.certificates', i, edit)}${ed(`about.certificates.${i}.title`, c.title, { tag: 'p', cls: 'title', ph: '자격증' }, edit)}${showIf(has(c.org)) ? ed(`about.certificates.${i}.org`, c.org, { tag: 'p', cls: 'org', ph: '발급 기관' }, edit) : ''}</div>`).join('')}
+          ${addBtn('about.certificates', '자격증', edit)}
+        </div>
+        <div>
+          ${ed('about.sectionTitles.skills', st.skills, { tag: 'h2', cls: 'mini-h', ph: 'SKILLS' }, edit)}
+          <div class="tags tags-sm">
+            ${(a.skills || []).map((s, i) => `<span class="tag">${ed(`about.skills.${i}`, s, { ph: '역량' }, edit)}${edit ? `<button type="button" class="tag-x" data-del="about.skills" data-i="${i}" aria-label="삭제">×</button>` : ''}</span>`).join('')}
+            ${addBtn('about.skills', '태그', edit)}
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -62,28 +81,15 @@ export function renderAbout(site, index, edit = false) {
   </section>
   ${edit ? `<div class="wrap">${addBtn('about.stats', '숫자', edit)}</div>` : ''}` : ''}
 
-  ${showIf(has(a.quote)) ? `
-  <section class="wrap section reveal">
-    <div class="quote-bar"></div>
-    ${ed('about.quote', a.quote, { tag: 'p', cls: 'quote pre', ph: '인용 문장' }, edit)}
-  </section>` : ''}
 
-  <section class="wrap section ruled two-col">
-    <div class="reveal">
-      ${ed('about.sectionTitles.education', st.education, { tag: 'h2', cls: 'h-section', ph: '학력·자격' }, edit)}
-      ${(a.education || []).map((e, i) => `<div class="edu-item">${listBtns('about.education', i, edit)}${ed(`about.education.${i}.period`, e.period, { tag: 'p', cls: 'label', plain: true, ph: '기간' }, edit)}${ed(`about.education.${i}.title`, e.title, { tag: 'p', cls: 'title', ph: '학교·전공' }, edit)}${ed(`about.education.${i}.org`, e.org, { tag: 'p', cls: 'org', ph: '기관' }, edit)}</div>`).join('')}
-      ${addBtn('about.education', '학력', edit)}
-      ${(a.certificates || []).map((c, i) => `<div class="edu-item">${listBtns('about.certificates', i, edit)}${ed(`about.certificates.${i}.title`, c.title, { tag: 'p', cls: 'title', ph: '자격증' }, edit)}${ed(`about.certificates.${i}.org`, c.org, { tag: 'p', cls: 'org', ph: '발급 기관' }, edit)}</div>`).join('')}
-      ${addBtn('about.certificates', '자격증', edit)}
+
+  ${!edit && featured.length ? `
+  <section class="wrap section ruled reveal">
+    <h2 class="h-section">${esc(t(st.featured) || 'SELECTED WORKS')}</h2>
+    <div class="work-list" style="padding-bottom:0">
+      ${featured.map((w, i) => `<a class="work-row" href="project.html?id=${encodeURIComponent(w.id)}"><span class="num">${String(i + 1).padStart(2, '0')}</span><span><span class="t">${esc(t(w.title))} <span class="arrow" aria-hidden="true">→</span></span><span class="s">${esc(t(w.summary))}</span></span><span class="tg">${esc((w.tags || []).map(t).filter(Boolean).join(' · '))}</span><span class="y">${esc(w.year)}</span></a>`).join('')}
     </div>
-    <div class="reveal">
-      ${ed('about.sectionTitles.skills', st.skills, { tag: 'h2', cls: 'h-section', ph: 'SKILLS' }, edit)}
-      <div class="tags">
-        ${(a.skills || []).map((s, i) => `<span class="tag">${ed(`about.skills.${i}`, s, { ph: '역량' }, edit)}${edit ? `<button type="button" class="tag-x" data-del="about.skills" data-i="${i}" aria-label="삭제">×</button>` : ''}</span>`).join('')}
-        ${addBtn('about.skills', '태그', edit)}
-      </div>
-    </div>
-  </section>
+  </section>` : ''}
 
   ${showIf((a.sideProjects || []).length) ? `
   <section class="wrap section ruled reveal">
@@ -96,14 +102,6 @@ export function renderAbout(site, index, edit = false) {
           : url ? `<a href="${esc(url)}" ${/^https?:/i.test(url) ? 'target="_blank" rel="noopener"' : ''}>${inner}</a>` : `<div class="side">${inner}</div>`;
       }).join('')}
       ${addBtn('about.sideProjects', '사이드 프로젝트', edit)}
-    </div>
-  </section>` : ''}
-
-  ${!edit && featured.length ? `
-  <section class="wrap section ruled reveal">
-    <h2 class="h-section">${esc(t(st.featured) || 'SELECTED WORKS')}</h2>
-    <div class="work-list" style="padding-bottom:0">
-      ${featured.map((w, i) => `<a class="work-row" href="project.html?id=${encodeURIComponent(w.id)}"><span class="num">${String(i + 1).padStart(2, '0')}</span><span><span class="t">${esc(t(w.title))} <span class="arrow" aria-hidden="true">→</span></span><span class="s">${esc(t(w.summary))}</span></span><span class="tg">${esc((w.tags || []).map(t).filter(Boolean).join(' · '))}</span><span class="y">${esc(w.year)}</span></a>`).join('')}
     </div>
   </section>` : ''}
   `;

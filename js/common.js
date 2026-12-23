@@ -128,14 +128,14 @@ export function renderFooter(site) {
   f.className = 'site-footer';
   f.innerHTML = `
     <div class="f-top">
-      <img src="${esc(p.logoWhite)}" alt="${esc(t(p.name))}">
+      <a class="f-logo" href="./" aria-label="홈으로"><img src="${esc(p.logoWhite)}" alt="${esc(t(p.name))}"></a>
       <div class="f-cols">
         <div><p class="h">${getLang() === 'en' ? 'Contact' : '연락'}</p>${p.email ? `<a href="mailto:${esc(p.email)}">${esc(p.email)}</a><br>` : ''}${side.slice(0, 2).map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(t(s.title))}</a><br>`).join('')}</div>
         <div><p class="h">${getLang() === 'en' ? 'Index' : '바로가기'}</p><a href="./">ABOUT</a><br><a href="work.html">WORK</a></div>
-        <div><p class="h">${getLang() === 'en' ? 'Based in' : '기반'}</p><span>${esc(t(p.location))}</span><br><span>${esc(t(p.languages))}</span></div>
+        <div><p class="h">${getLang() === 'en' ? 'Based in' : '기반'}</p><span>${esc(t(p.location))}</span></div>
       </div>
     </div>
-    <p class="f-copy">© ${new Date().getFullYear()} ${esc(t(p.name))}</p>`;
+    <p class="f-copy">© ${new Date().getFullYear()} ${esc((p.name?.en || 'Changjin Choi').toUpperCase())}</p>`;
 }
 
 export function previewBar() {
