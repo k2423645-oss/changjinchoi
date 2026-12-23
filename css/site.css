@@ -42,21 +42,32 @@ p, h1, h2, h3 { margin: 0; }
 .dot { color: var(--accent); }
 
 /* ABOUT */
-.hero { padding-top: 96px; padding-bottom: 64px; }
-.hero h1 { font-size: clamp(64px, 12.8vw, 184px); line-height: 0.95; font-weight: 800; letter-spacing: -0.045em; }
-.hero .subtitle { margin-top: 24px; font-size: 22px; font-weight: 500; color: var(--muted); letter-spacing: 0.02em; }
-.intro-grid { display: flex; flex-wrap: wrap; gap: 80px; padding-bottom: 120px; }
-.intro-grid .photo { flex: 1 1 440px; max-width: 600px; }
+.hero { padding-top: 64px; padding-bottom: 48px; }
+.hero h1 { font-size: clamp(48px, 8.5vw, 122px); line-height: 0.95; font-weight: 800; letter-spacing: -0.045em; }
+.hero .subtitle { margin-top: 18px; font-size: 20px; font-weight: 500; color: var(--muted); letter-spacing: 0.02em; }
+.intro-grid { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 72px; padding-bottom: 120px; }
+/* 사진은 한 화면 높이 안에 들어오도록: 높이 = 화면 높이 - 헤더 - 여백, 너비는 4:5 비율로 계산 */
+.intro-grid .photo { flex: 0 1 auto; width: min(560px, calc((100vh - 140px) * 0.8)); position: sticky; top: 112px; }
 .intro-grid .photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .timeline { flex: 1 1 480px; display: flex; flex-direction: column; gap: 8px; padding-top: 8px; }
-.tl-item { padding: 28px 32px; transition: background .2s; }
+.tl-item { padding: 24px 32px; transition: background .2s; }
 .tl-item:hover, .tl-item:first-child { background: var(--tint); }
 .timeline:hover .tl-item:first-child:not(:hover) { background: transparent; }
 .tl-item .period { font-size: 14px; color: var(--muted); }
-.tl-item .title { margin-top: 6px; font-size: 34px; font-weight: 750; letter-spacing: -0.02em; }
+.tl-item .title { margin-top: 4px; font-size: 30px; font-weight: 750; letter-spacing: -0.02em; }
 .tl-item .org { margin-top: 4px; font-size: 17px; font-weight: 600; }
-.tl-item .desc { margin-top: 14px; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
-.mail-link { margin: 24px 32px 0; font-size: 17px; font-weight: 700; }
+.tl-item .desc { margin-top: 10px; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+.mail-link { align-self: flex-start; margin: 20px 32px 0; font-size: 20px; font-weight: 750; letter-spacing: -0.01em; border-bottom: 2px solid var(--accent); padding-bottom: 4px; }
+.mail-link:hover { color: var(--accent); }
+/* 경력 아래 학력·자격 / SKILLS 요약 */
+.mini-info { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 40px; margin: 36px 32px 0; padding-top: 24px; border-top: 1px solid var(--rule); }
+.mini-h { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 16px; }
+.mini-item + .mini-item { margin-top: 14px; }
+.mini-item .label { font-size: 12px; color: var(--muted); }
+.mini-item .title { margin-top: 2px; font-size: 16px; font-weight: 700; }
+.mini-item .org { margin-top: 2px; font-size: 13px; color: var(--ink-2); }
+.tags-sm { gap: 8px; }
+.tags-sm .tag { padding: 7px 13px; font-size: 13px; }
 .intro { display: flex; flex-wrap: wrap; gap: 80px; }
 .intro .headline { flex: 1 1 420px; font-size: 34px; line-height: 1.35; font-weight: 750; letter-spacing: -0.02em; }
 .intro .body { flex: 1 1 480px; display: flex; flex-direction: column; gap: 20px; font-size: 17px; line-height: 1.75; color: var(--ink-2); }
@@ -155,6 +166,8 @@ figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
 .site-footer a:hover { color: #C9C9C3; }
 .f-top { display: flex; flex-wrap: wrap; gap: 64px; justify-content: space-between; }
 .f-top img { width: 72px; height: 72px; object-fit: contain; }
+.f-logo { display: inline-block; transition: opacity .2s; }
+.f-logo:hover { opacity: .7; }
 .f-cols { display: flex; flex-wrap: wrap; gap: 96px; font-size: 16px; line-height: 2; }
 .f-cols .h { margin-bottom: 8px; font-size: 13px; color: #A3A39C; line-height: 1.5; }
 .f-copy { margin-top: 80px; font-size: 13px; color: #A3A39C; }
@@ -175,6 +188,7 @@ figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
   .stats, .results { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stat:nth-child(3), .results .r:nth-child(3) { padding-left: 0; border-left: 0; }
   .stat:nth-child(n+3), .results .r:nth-child(n+3) { border-top: 1px solid var(--rule); }
+  .intro-grid .photo { position: static; }
 }
 @media (max-width: 768px) {
   :root { --pad: 24px; }
@@ -187,6 +201,9 @@ figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
   .quote { font-size: 28px; }
   .tl-item { padding: 20px; }
   .tl-item .title { font-size: 28px; }
+  .intro-grid .photo { width: 100%; }
+  .mail-link { margin: 16px 20px 0; font-size: 18px; }
+  .mini-info { grid-template-columns: 1fr; gap: 28px; margin: 36px 20px 0; }
   .stat .value, .results .v { font-size: 40px; }
   .work-head p { font-size: 19px; }
   .filters { gap: 20px; font-size: 15px; }
