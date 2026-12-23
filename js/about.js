@@ -2,7 +2,6 @@
 import { loadSite, loadIndex, getLang, t, has, esc, safeUrl, applyTheme, setMeta, renderHeader, renderFooter, previewBar, adminButton, reveal, fail, visibleProjects } from './common.js';
 
 let SITE = null, INDEX = null;
-const CTA_DEFAULT = { ko: '함께 일해 볼까요?', en: 'Let’s work together' };
 
 // 편집 가능한 글자 조각. edit=true면 data-edit 속성이 붙어 화면에서 바로 고칠 수 있음
 function ed(path, value, { tag = 'span', cls = '', plain = false, ph = '' } = {}, edit) {
@@ -41,9 +40,6 @@ export function renderAbout(site, index, edit = false) {
           ${showIf(has(c.desc)) ? ed(`about.career.${i}.desc`, c.desc, { tag: 'p', cls: 'desc', ph: '한 줄 설명' }, edit) : ''}
         </div>`).join('')}
       ${addBtn('about.career', '경력', edit)}
-      ${p.email || edit ? (edit
-        ? `<p class="mail-link">${ed('profile.cta', p.cta, { ph: CTA_DEFAULT.ko }, edit)} ↗</p>`
-        : `<a class="mail-link" href="mailto:${esc(p.email)}">${esc(t(p.cta) || CTA_DEFAULT[getLang()] || CTA_DEFAULT.ko)} <span aria-hidden="true">↗</span></a>`) : ''}
       <div class="mini-info reveal">
         <div>
           ${ed('about.sectionTitles.education', st.education, { tag: 'h2', cls: 'mini-h', ph: '학력·자격' }, edit)}

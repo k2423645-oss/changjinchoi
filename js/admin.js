@@ -186,7 +186,6 @@ function viewBasic() {
       field('이름 아래 부제', i18nInput(p, 'subtitle'), '예: CONTENT · EVENTS · OPERATIONS'),
       field('공개 이메일', textInput(p, 'email', { type: 'email' }), 'CONTACT 메뉴와 푸터에 쓰입니다. 연락처는 이것 하나만 공개됩니다.'),
       field('기반 지역', i18nInput(p, 'location')),
-      field('연락 버튼 문구', i18nInput(p, 'cta'), '비우면 "함께 일해 볼까요?"가 나옵니다. 누르면 메일 쓰기 창이 열립니다.'),
       field('프로필 사진', imageInput(p, 'photo', 'about')),
       field('로고 (검정)', imageInput(p, 'logo', 'brand'), '헤더에 쓰입니다.'),
       field('로고 (흰색)', imageInput(p, 'logoWhite', 'brand'), '푸터(검정 바탕)에 쓰입니다.')),
