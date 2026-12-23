@@ -152,6 +152,15 @@
         "en": ""
       },
       "video": "https://www.youtube.com/watch?v=QMswwTPIUy8"
+    },
+    {
+      "src": "https://img.youtube.com/vi/uzC7sMvkV6o/maxresdefault.jpg",
+      "orientation": "landscape",
+      "video": "https://www.youtube.com/watch?v=uzC7sMvkV6o",
+      "caption": {
+        "ko": "KBC25 WING SHOWCASE",
+        "en": ""
+      }
     }
   ],
   "links": [
@@ -163,7 +172,9 @@
       "url": "https://youtu.be/QMswwTPIUy8"
     }
   ],
-  "sectionsOff": [],
+  "sectionsOff": [
+    "links"
+  ],
   "sectionTitles": {
     "challenge": {
       "ko": "배경",
