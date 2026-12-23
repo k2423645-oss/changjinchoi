@@ -124,7 +124,7 @@ p, h1, h2, h3 { margin: 0; }
 .meta-row { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
 .meta-row .k { font-size: 13px; font-weight: 700; color: var(--muted); }
 .p-top .hero-img { flex: 1 1 520px; }
-.p-top .hero-img img, .ph { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--slot); }
+.p-top .hero-img img, .ph { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--slot); }
 .ph { display: flex; align-items: center; justify-content: center; color: var(--ink-2); font-size: 15px; }
 .statement { padding-top: 96px; padding-bottom: 96px; }
 .statement p { max-width: 1040px; font-size: clamp(28px, 3vw, 44px); line-height: 1.3; font-weight: 750; letter-spacing: -0.025em; }
