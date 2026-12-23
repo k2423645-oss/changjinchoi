@@ -38,7 +38,7 @@ p, h1, h2, h3 { margin: 0; }
 .section + .section.ruled, .ruled { border-top: 1px solid var(--rule); }
 .h-section { font-size: 48px; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 40px; }
 .label { font-size: 14px; color: var(--muted); }
-.k-label { font-size: 14px; font-weight: 800; letter-spacing: 0.04em; }
+.k-label { font-size: 28px; font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; }
 .dot { color: var(--accent); }
 
 /* ABOUT */
@@ -136,7 +136,7 @@ p, h1, h2, h3 { margin: 0; }
 .p-cols .k-label { margin-bottom: 24px; }
 .li { padding: 14px 0; border-bottom: 1px solid var(--rule); font-size: 18px; line-height: 1.5; }
 .p-block { padding-top: 80px; padding-bottom: 80px; border-top: 1px solid var(--rule); }
-.p-block > .k-label { margin-bottom: 32px; font-size: 28px; letter-spacing: -0.02em; }
+.p-block > .k-label { margin-bottom: 32px; }
 .results { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
 .results .r { padding: 32px 24px; }
 .results .r:first-child { padding-left: 0; }
