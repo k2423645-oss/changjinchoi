@@ -25,6 +25,32 @@
         }
       ],
       "cover": "assets/uploads/kbc-2025/20261218072331-kbc-2025-photo-audience-group-1920-1080.jpg"
+    },
+    {
+      "id": "lesson-manager",
+      "published": true,
+      "featured": true,
+      "title": {
+        "ko": "우쿨렐레 레슨 매니저 앱",
+        "en": ""
+      },
+      "summary": {
+        "ko": "일정·수업일지·악보를 한곳에서 보는 레슨 관리 앱",
+        "en": ""
+      },
+      "category": "tool",
+      "year": "2026",
+      "tags": [
+        {
+          "ko": "AI 활용",
+          "en": ""
+        },
+        {
+          "ko": "바이브코딩",
+          "en": ""
+        }
+      ],
+      "cover": "assets/uploads/lesson-manager/20261226162210-ukulele-lesson.png"
     }
   ]
 }

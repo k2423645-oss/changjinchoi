@@ -1,0 +1,192 @@
+{
+  "id": "lesson-manager",
+  "published": true,
+  "featured": true,
+  "title": {
+    "ko": "우쿨렐레 레슨 매니저 앱",
+    "en": ""
+  },
+  "summary": {
+    "ko": "일정·수업일지·악보를 한곳에서 보는 레슨 관리 앱",
+    "en": ""
+  },
+  "category": "tool",
+  "year": "2026",
+  "tags": [
+    {
+      "ko": "AI 활용",
+      "en": ""
+    },
+    {
+      "ko": "바이브코딩",
+      "en": ""
+    }
+  ],
+  "cover": "assets/uploads/lesson-manager/20261226162210-ukulele-lesson.png",
+  "meta": {
+    "client": {
+      "ko": "김시소",
+      "en": "KIMSISO"
+    },
+    "industry": {
+      "ko": "",
+      "en": ""
+    },
+    "period": {
+      "ko": "2026.12.09 - 12.31",
+      "en": ""
+    },
+    "role": {
+      "ko": "기획 · 제작 · 운영",
+      "en": ""
+    },
+    "contribution": {
+      "ko": "",
+      "en": ""
+    },
+    "platform": {
+      "ko": "웹",
+      "en": "웹"
+    }
+  },
+  "statement": {
+    "ko": "카톡에 흩어지던 레슨 기록을, AI로 앱 하나에 모았습니다.",
+    "en": ""
+  },
+  "challenge": {
+    "ko": "우쿨렐레를 가르치는 클라이언트는 레슨 일정과 수업일지, 악보를 모두 카톡으로 주고받았습니다. 새 메시지가 쌓일수록 기록은 위로 밀려났고, 지난 수업 내용을 확인하려면 대화를 한참 거슬러 올라가야 했습니다.",
+    "en": ""
+  },
+  "scope": [
+    {
+      "ko": "일정 — 다음 수업을 바로 확인",
+      "en": ""
+    },
+    {
+      "ko": "수업일지 — 배운 내용을 수업별로 기록",
+      "en": ""
+    },
+    {
+      "ko": "자료실 — 악보 PDF를 올리고 다시 보기",
+      "en": ""
+    },
+    {
+      "ko": "신청곡 — 배우고 싶은 곡을 수강생이 직접 신청",
+      "en": ""
+    }
+  ],
+  "responsibilities": [
+    {
+      "ko": "악보 공유 — 파일을 하나씩 GitHub에 등록하는 대신 구글 드라이브를 연동해, 앱에서 올리면 수강생이 바로 열람",
+      "en": ""
+    },
+    {
+      "ko": "간편 로그인 — 수강생은 회원가입 없이, 선생님이 등록한 정보로 바로 접속",
+      "en": ""
+    },
+    {
+      "ko": "화면 구성 — 선생님과 수강생의 화면을 나눠, 각자 필요한 정보만 표시",
+      "en": ""
+    },
+    {
+      "ko": "운영 비용 — 사용 규모에 맞춰 GitHub과 구글 도구만으로 무료 운영",
+      "en": ""
+    }
+  ],
+  "solution": {
+    "ko": "기획은 직접, 구현은 Claude Code로 했습니다. 지금도 선생님과 수강생이 레슨에 쓰고 있으며, 사용 의견을 반영해 개선하고 있습니다.",
+    "en": ""
+  },
+  "results": [
+    {
+      "value": {
+        "ko": "",
+        "en": ""
+      },
+      "label": {
+        "ko": "",
+        "en": ""
+      }
+    }
+  ],
+  "boundary": {
+    "ko": "",
+    "en": ""
+  },
+  "gallery": [
+    {
+      "src": "assets/uploads/lesson-manager/20261226161925-lesson.jpg",
+      "orientation": "portrait",
+      "video": "",
+      "caption": {
+        "ko": "로그인 화면",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/lesson-manager/20261226161943-lesson.jpg",
+      "orientation": "portrait",
+      "video": "",
+      "caption": {
+        "ko": "선생님 화면 - 홈",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/lesson-manager/20261226162021-lesson.jpg",
+      "orientation": "portrait",
+      "video": "",
+      "caption": {
+        "ko": "선생님 화면 - 일정",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/lesson-manager/20261226162033-lesson.jpg",
+      "orientation": "landscape",
+      "video": "",
+      "caption": {
+        "ko": "학생 화면 - 수강 현황",
+        "en": ""
+      }
+    }
+  ],
+  "links": [],
+  "sectionsOff": [
+    "results"
+  ],
+  "sectionTitles": {
+    "challenge": {
+      "ko": "배경",
+      "en": ""
+    },
+    "scope": {
+      "ko": "주요 기능",
+      "en": ""
+    },
+    "responsibilities": {
+      "ko": "설계 기준",
+      "en": ""
+    },
+    "solution": {
+      "ko": "AI 활용",
+      "en": ""
+    },
+    "results": {
+      "ko": "",
+      "en": ""
+    },
+    "boundary": {
+      "ko": "",
+      "en": ""
+    },
+    "gallery": {
+      "ko": "",
+      "en": ""
+    },
+    "links": {
+      "ko": "",
+      "en": ""
+    }
+  }
+}
