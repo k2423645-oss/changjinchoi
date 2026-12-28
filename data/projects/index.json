@@ -107,7 +107,7 @@
     {
       "id": "kbc-2025",
       "published": true,
-      "featured": true,
+      "featured": false,
       "title": {
         "ko": "코리아 비트박스 챔피언쉽 (22 - 25)",
         "en": "Korea Beatbox Championship"
