@@ -1,0 +1,210 @@
+{
+  "id": "beatbox-inside",
+  "published": true,
+  "featured": true,
+  "title": {
+    "ko": "비트박스 인사이드",
+    "en": ""
+  },
+  "summary": {
+    "ko": "비트박스를 처음 만나는 사람을 위한 매거진 블로그 운영",
+    "en": ""
+  },
+  "category": "content",
+  "year": "2017 — 현재",
+  "tags": [
+    {
+      "ko": "블로그 운영",
+      "en": ""
+    }
+  ],
+  "cover": "assets/uploads/beatbox-inside/20261228075836-1-home.jpg",
+  "meta": {
+    "client": {
+      "ko": "개인 프로젝트",
+      "en": "PERSONAL PROJECT"
+    },
+    "industry": {
+      "ko": "",
+      "en": ""
+    },
+    "period": {
+      "ko": "2017 — 현재",
+      "en": ""
+    },
+    "role": {
+      "ko": "기획 · 섭외 · 집필 · 편집",
+      "en": ""
+    },
+    "contribution": {
+      "ko": "",
+      "en": ""
+    },
+    "platform": {
+      "ko": "네이버 블로그",
+      "en": "Naver Blog"
+    }
+  },
+  "statement": {
+    "ko": "좋아하던 비트박스를 쉽게 풀어 썼고, 그 글이 직업이 됐습니다.",
+    "en": ""
+  },
+  "challenge": {
+    "ko": "2017년, 비트박스는 아는 사람만 아는 서브컬처였습니다. 좋아하는 문화를 더 많은 사람에게 알리고 싶어, 처음 보는 사람도 이해할 수 있는 비트박스 매거진을 시작했습니다.",
+    "en": ""
+  },
+  "scope": [
+    {
+      "ko": "음악 소개 — 비트박스 커버와 비트박스 오리지널 곡 소개",
+      "en": ""
+    },
+    {
+      "ko": "비트박스 배우기 — 기본 소리부터 익히는 입문 강좌",
+      "en": ""
+    },
+    {
+      "ko": "아티스트 — 인터뷰와 스타일별 소개",
+      "en": ""
+    },
+    {
+      "ko": "행사 소식 — 비트박스 대회와 공연 정보",
+      "en": ""
+    }
+  ],
+  "responsibilities": [
+    {
+      "ko": "익숙한 노래로 시작 — 누구나 아는 K-POP 커버를 앞세워, 비트박스가 낯선 사람의 호기심부터 자극",
+      "en": ""
+    },
+    {
+      "ko": "가장 빠르게 소리 배우기 — 드럼 기초처럼 기본 소리를 골라, 일반인도 바로 따라 할 수 있게 구성",
+      "en": ""
+    },
+    {
+      "ko": "아티스트 특징으로 소개 — 베이스, 보컬, 리듬, 고유한 소리로 나눠 차이를 듣는 재미를 설명",
+      "en": ""
+    },
+    {
+      "ko": "아티스트에게 직접 질문 — 씬을 대표하는 비트박서들을 섭외해, 음악관과 작업 이야기를 인터뷰",
+      "en": ""
+    }
+  ],
+  "solution": {
+    "ko": "꾸준히 쓴 글을 계기로 2019년 넉다운 엔터테인먼트에 입사했습니다. 글로 소개하던 비트박스를, 이후에는 아티스트 채널과 앨범, 대회, 행사, 콘텐츠로 직접 만들었습니다.",
+    "en": ""
+  },
+  "results": [
+    {
+      "value": {
+        "ko": "26만 +",
+        "en": ""
+      },
+      "label": {
+        "ko": "누적 방문자",
+        "en": ""
+      }
+    },
+    {
+      "value": {
+        "ko": "400 +",
+        "en": ""
+      },
+      "label": {
+        "ko": "발행한 글",
+        "en": ""
+      }
+    },
+    {
+      "value": {
+        "ko": "31만 +",
+        "en": ""
+      },
+      "label": {
+        "ko": "누적 조회수",
+        "en": ""
+      }
+    }
+  ],
+  "boundary": {
+    "ko": "",
+    "en": ""
+  },
+  "gallery": [
+    {
+      "src": "assets/uploads/beatbox-inside/20261228080335-1-home.jpg",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "블로그 홈",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/beatbox-inside/20261228080345-2-article-interview-wing.jpg",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "아티스트 인터뷰 - 윙",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/beatbox-inside/20261228080400-3-article-wing.png",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "아티스트 소개 - 윙",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/beatbox-inside/20261228080412-4-article-pink-venom.jpg",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "음악 소개 - PINK VENOM",
+        "en": ""
+      }
+    }
+  ],
+  "links": [
+    {
+      "label": {
+        "ko": "블로그 바로가기",
+        "en": ""
+      },
+      "url": "https://blog.naver.com/beatboxkorea"
+    }
+  ],
+  "sectionsOff": [],
+  "sectionTitles": {
+    "challenge": {
+      "ko": "배경",
+      "en": ""
+    },
+    "scope": {
+      "ko": "콘텐츠 구성",
+      "en": ""
+    },
+    "responsibilities": {
+      "ko": "쉽게 풀어낸 방법",
+      "en": ""
+    },
+    "solution": {
+      "ko": "그 후",
+      "en": ""
+    },
+    "results": {
+      "ko": "",
+      "en": ""
+    },
+    "boundary": {
+      "ko": "",
+      "en": ""
+    },
+    "gallery": {
+      "ko": "실제 화면",
+      "en": ""
+    },
+    "links": {
+      "ko": "",
+      "en": ""
+    }
+  }
+}

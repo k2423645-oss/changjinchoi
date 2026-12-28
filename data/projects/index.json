@@ -1,6 +1,32 @@
 {
   "projects": [
     {
+      "id": "kbc-2025",
+      "published": true,
+      "featured": true,
+      "title": {
+        "ko": "코리아 비트박스 챔피언쉽 (22 - 25)",
+        "en": "Korea Beatbox Championship"
+      },
+      "summary": {
+        "ko": "한국 비트박스 챔피언 선발전",
+        "en": ""
+      },
+      "category": "event",
+      "year": "2025",
+      "tags": [
+        {
+          "ko": "행사 운영",
+          "en": "Event ops"
+        },
+        {
+          "ko": "예산",
+          "en": "Budget"
+        }
+      ],
+      "cover": "assets/uploads/kbc-2025/20261218072331-kbc-2025-photo-audience-group-1920-1080.jpg"
+    },
+    {
       "id": "lesson-manager",
       "published": true,
       "featured": true,
@@ -57,30 +83,26 @@
       "cover": "assets/uploads/aeyl-homepage/20261228071846-1-about.png"
     },
     {
-      "id": "kbc-2025",
+      "id": "beatbox-inside",
       "published": true,
       "featured": true,
       "title": {
-        "ko": "코리아 비트박스 챔피언쉽 (22 - 25)",
-        "en": "Korea Beatbox Championship"
-      },
-      "summary": {
-        "ko": "한국 비트박스 챔피언 선발전",
+        "ko": "비트박스 인사이드",
         "en": ""
       },
-      "category": "event",
-      "year": "2025",
+      "summary": {
+        "ko": "비트박스를 처음 만나는 사람을 위한 매거진 블로그 운영",
+        "en": ""
+      },
+      "category": "content",
+      "year": "2017 — 현재",
       "tags": [
         {
-          "ko": "행사 운영",
-          "en": "Event ops"
-        },
-        {
-          "ko": "예산",
-          "en": "Budget"
+          "ko": "블로그 운영",
+          "en": ""
         }
       ],
-      "cover": "assets/uploads/kbc-2025/20261218072331-kbc-2025-photo-audience-group-1920-1080.jpg"
+      "cover": "assets/uploads/beatbox-inside/20261228075836-1-home.jpg"
     }
   ]
 }
