@@ -487,6 +487,19 @@ function validate() {
   if (S.site.meta?.accent && !/^#[0-9a-f]{6}$/i.test(S.site.meta.accent)) errs.push('강조색은 #RRGGBB 형식이어야 합니다');
   return errs;
 }
+// 내용에 적힌 assets/uploads/ 이미지 중 저장소에 없고, 이번 저장에도 안 들어가는 것
+async function missingUploads(allText) {
+  const refs = [...new Set((allText.match(/"assets\/uploads\/[^"\\]+"/g) || []).map(x => JSON.parse(x)))];
+  const dirs = new Map(), missing = [];
+  for (const r of refs) {
+    if (S.uploads.has(r)) continue;
+    const d = r.slice(0, r.lastIndexOf('/'));
+    if (!dirs.has(d)) dirs.set(d, new Set((await S.gh.listDir(d)).map(f => f.path)));
+    if (!dirs.get(d).has(r)) missing.push(r);
+  }
+  return missing;
+}
+
 async function save() {
   const errs = validate();
   const box = $('#save-errors'); box?.remove();
@@ -513,6 +526,20 @@ async function save() {
   if (indexStr !== S.indexOrig) { files.push({ path: 'data/projects/index.json', text: indexStr }); guards['data/projects/index.json'] = S.indexSha; if (!parts.length) parts.push('WORK 순서'); }
   for (const [path, b64] of S.uploads) if (allText.includes(JSON.stringify(path))) files.push({ path, base64: b64 });
   if (!files.length) { updateStatus('바뀐 내용이 없습니다'); return; }
+
+  // 내용에 적힌 이미지가 저장소에도, 이번에 올릴 목록에도 없으면 저장하지 않음 (깨진 이미지 방지)
+  updateStatus('이미지 확인 중…');
+  let missing = [];
+  try { missing = await missingUploads(allText); } catch (e) { console.warn('이미지 확인을 건너뜀', e); }
+  if (missing.length) {
+    updateStatus('저장하지 못했습니다', 'dirty');
+    $('#panel').prepend(h('div', { id: 'save-errors', class: 'errors', role: 'alert' },
+      h('b', { text: '저장소에 없는 이미지가 있어 저장하지 않았습니다' }),
+      h('p', { text: '새로고침하거나 초안을 복원하면, 올리기만 하고 저장하지 않은 이미지는 사라집니다. 아래 이미지를 다시 올리거나 비운 뒤 저장해 주세요.' }),
+      h('ul', {}, ...missing.map(m => h('li', { text: m })))));
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return;
+  }
 
   const btn = $('#btn-save'); btn.disabled = true;
   updateStatus('저장 중…');
