@@ -16,7 +16,8 @@ export function renderAbout(site, index, edit = false) {
   const p = site.profile || {}, a = site.about || {}, st = a.sectionTitles || {};
   const name = t(p.name);
   const career = a.career || [];
-  const featured = visibleProjects(index).filter(x => x.featured).slice(0, 3);
+  // 대표로 표시한 프로젝트는 개수 제한 없이 WORK 목록 순서대로 모두 보여 줌
+  const featured = visibleProjects(index).filter(x => x.featured);
   const showIf = (cond) => edit || cond;
 
   return `
@@ -82,9 +83,10 @@ export function renderAbout(site, index, edit = false) {
   ${!edit && featured.length ? `
   <section class="wrap section ruled reveal">
     <h2 class="h-section">${esc(t(st.featured) || 'SELECTED WORKS')}</h2>
-    <div class="work-list" style="padding-bottom:0">
+    <div class="featured-wrap"><div class="work-list featured-list" style="padding-bottom:0" tabindex="-1">
       ${featured.map((w, i) => `<a class="work-row" href="project.html?id=${encodeURIComponent(w.id)}"><span class="num">${String(i + 1).padStart(2, '0')}</span><span><span class="t">${esc(t(w.title))} <span class="arrow" aria-hidden="true">→</span></span><span class="s">${esc(t(w.summary))}</span></span><span class="tg">${esc((w.tags || []).map(t).filter(Boolean).join(' · '))}</span><span class="y">${esc(w.year)}</span></a>`).join('')}
-    </div>
+    </div><p class="featured-more" hidden aria-hidden="true">${getLang() === 'en' ? 'Scroll for more ↓' : '스크롤해서 더 보기 ↓'}</p><button type="button" class="featured-expand" hidden></button></div>
+    <a class="featured-all" href="work.html">${getLang() === 'en' ? 'View all work' : 'WORK 전체 보기'} <span aria-hidden="true">→</span></a>
   </section>` : ''}
 
   ${showIf((a.sideProjects || []).length) ? `
@@ -103,6 +105,50 @@ export function renderAbout(site, index, edit = false) {
   `;
 }
 
+// 대표 작업이 정해진 개수(어드민 '처음 보이는 개수', 기본 5)를 넘으면
+// PC: 그 개수 높이까지만 보이고 목록 안에서 스크롤 / 휴대폰: 그 개수만 보이고 '더 보기'로 펼침
+const MOBILE = window.matchMedia('(max-width: 768px)');
+function fitFeatured(main, site) {
+  const list = main.querySelector('.featured-list');
+  if (!list) return;
+  const n = Math.max(1, parseInt(site.about?.featuredVisible, 10) || 5);
+  const wrap = list.parentElement, more = wrap.querySelector('.featured-more'), btn = wrap.querySelector('.featured-expand');
+  const rows = [...list.children];
+  const en = getLang() === 'en';
+  let expanded = false;
+  const update = () => {
+    const atEnd = list.scrollTop + list.clientHeight >= list.scrollHeight - 2;
+    wrap.classList.toggle('at-end', atEnd);
+    more.hidden = atEnd;
+  };
+  const apply = () => {
+    list.style.maxHeight = ''; wrap.classList.remove('scrollable', 'at-end'); more.hidden = true; btn.hidden = true;
+    rows.forEach(r => { r.hidden = false; });
+    if (rows.length <= n) return;
+    if (MOBILE.matches) {
+      rows.forEach((r, i) => { r.hidden = !expanded && i >= n; });
+      btn.hidden = false;
+      btn.textContent = expanded ? (en ? 'Show less ↑' : '접기 ↑') : (en ? `Show ${rows.length - n} more ↓` : `더 보기 (+${rows.length - n}) ↓`);
+      btn.setAttribute('aria-expanded', String(expanded));
+      return;
+    }
+    const top = rows[0].getBoundingClientRect().top;
+    const bottom = rows[n - 1].getBoundingClientRect().bottom;
+    list.style.maxHeight = Math.ceil(bottom - top) + 'px';
+    wrap.classList.add('scrollable');
+    update();
+  };
+  btn.addEventListener('click', () => {
+    expanded = !expanded;
+    apply();
+    if (!expanded) wrap.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  });
+  list.addEventListener('scroll', update, { passive: true });
+  let tm; window.addEventListener('resize', () => { clearTimeout(tm); tm = setTimeout(apply, 120); });
+  apply();
+  document.fonts?.ready.then(apply);
+}
+
 async function main() {
   try {
     [SITE, INDEX] = await Promise.all([loadSite(), loadIndex().catch(() => ({ projects: [] }))]);
@@ -116,6 +162,7 @@ async function main() {
     const main = document.querySelector('main');
     main.innerHTML = renderAbout(SITE, INDEX);
     reveal(main);
+    fitFeatured(main, SITE);
     adminButton(async () => {
       const m = await import('./inline-edit.js');
       m.startInlineEdit({ site: SITE, index: INDEX, render: renderAbout, main });

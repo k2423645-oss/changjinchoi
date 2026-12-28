@@ -204,6 +204,12 @@ function viewAbout() {
       field('SKILLS', i18nInput(st, 'skills')),
       field('SIDE PROJECTS', i18nInput(st, 'sideProjects')),
       field('대표 작업 (WORK에서 \'대표\'로 표시한 프로젝트)', i18nInput(st, 'featured'))),
+    card('대표 작업 (SELECTED WORKS)', 'WORK에서 \'대표\'로 표시한 프로젝트가 WORK 목록 순서대로 나옵니다.',
+      field('처음 보이는 개수', (() => {
+        const el = h('input', { type: 'number', min: '1', max: '20', step: '1', value: a.featuredVisible ?? 5, placeholder: '5' });
+        el.addEventListener('input', () => { const n = parseInt(el.value, 10); a.featuredVisible = Number.isFinite(n) && n > 0 ? Math.min(20, n) : 5; touch(); });
+        return el;
+      })(), '이 개수를 넘으면 PC에서는 목록 안에서 스크롤, 휴대폰에서는 \'더 보기\' 버튼으로 펼칩니다. 기본 5개.')),
     card('소개', null,
       field('소개 한 줄', i18nInput(a, 'headline', { area: true }), '줄바꿈은 화면에서도 줄바꿈으로 보입니다.'),
       field('본문 문단', i18nList(a, 'body', { area: true, addLabel: '문단' }))),
@@ -345,7 +351,7 @@ function projectForm(p, { isTemplate = false, isNew = false, key } = {}) {
     idInput.addEventListener('input', () => { p.id = idInput.value.trim().toLowerCase(); touch(); });
     out.push(card('카드 정보', 'WORK 목록 한 줄에 보이는 정보입니다.',
       field('주소용 id', idInput, isNew ? '영문 소문자·숫자·하이픈(-)만. 사이트 주소가 project.html?id=이 값 이 됩니다.' : '저장된 페이지의 주소는 바꿀 수 없습니다. 바꾸려면 복제해서 새 주소로 저장한 뒤 이전 것을 지우세요.'),
-      h('div', { class: 'group' }, boolInput(p, 'published', '사이트에 게시 (끄면 초안)'), boolInput(p, 'featured', 'ABOUT의 대표 작업에 표시')),
+      h('div', { class: 'group' }, boolInput(p, 'published', '사이트에 게시 (끄면 초안)'), boolInput(p, 'featured', 'ABOUT의 대표 작업에 표시 (WORK 목록 순서대로 나옴)')),
       field('제목', i18nInput(p, 'title')),
       field('한 줄 요약', i18nInput(p, 'summary', { area: true }), '목록과 상세 상단에 보입니다. 60자 이내 권장.'),
       field('분야', categoryField(p), '목록에 맞는 분야가 없으면 \'+ 새 분야\'로 바로 만들 수 있습니다. 이름·순서는 WORK 탭의 \'분야(필터 탭)\'에서 고칩니다.'),
