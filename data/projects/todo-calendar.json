@@ -1,0 +1,175 @@
+{
+  "id": "todo-calendar",
+  "published": true,
+  "featured": true,
+  "title": {
+    "ko": "TO-DO 캘린더",
+    "en": "TO-DO CALENDAR"
+  },
+  "summary": {
+    "ko": "내 할 일과 맡긴 일의 마감을 한 달력에서 챙기는 업무 관리 도구",
+    "en": ""
+  },
+  "category": "web-app",
+  "year": "2026",
+  "tags": [
+    {
+      "ko": "AI 활용",
+      "en": ""
+    },
+    {
+      "ko": "바이브 코딩",
+      "en": ""
+    }
+  ],
+  "cover": "assets/uploads/todo-calendar/20261228083602-todo-1-home.jpg",
+  "meta": {
+    "client": {
+      "ko": "개인 프로젝트",
+      "en": "Personal Project"
+    },
+    "industry": {
+      "ko": "",
+      "en": ""
+    },
+    "period": {
+      "ko": "2026",
+      "en": ""
+    },
+    "role": {
+      "ko": "기획 · 설계 · AI 활용 개발",
+      "en": ""
+    },
+    "contribution": {
+      "ko": "",
+      "en": ""
+    },
+    "platform": {
+      "ko": "웹 (PC 브라우저)",
+      "en": "Web (desktop browser)"
+    }
+  },
+  "statement": {
+    "ko": "팔로업은 기억이 아니라 날짜가 챙기게 했습니다.",
+    "en": ""
+  },
+  "challenge": {
+    "ko": "할 일은 제 일만 적어 두고 있었습니다. 다른 팀에 맡긴 일은 목록에 없어서, 회신이 늦거나 결과물이 마감을 넘겨도 알아채는 게 늦었습니다. 맡긴 일도 내 일처럼 날짜를 붙여 관리할 도구가 필요했습니다.",
+    "en": ""
+  },
+  "scope": [
+    {
+      "ko": "월간 달력 — 날짜별 할 일과 마감을 한 화면에서 확인",
+      "en": ""
+    },
+    {
+      "ko": "맡긴 일 — 협업 대상, 요청한 날, 최종 마감일, 진행 상태를 함께 기록",
+      "en": ""
+    },
+    {
+      "ko": "오늘 팔로업할 것 — 연락이 필요한 맡긴 일만 따로 모아 표시",
+      "en": ""
+    },
+    {
+      "ko": "프로젝트 태그 — '#프로젝트'로 입력하면 색상으로 구분하고 필터로 모아 보기",
+      "en": ""
+    }
+  ],
+  "responsibilities": [
+    {
+      "ko": "받을 날 자동 계산 — 최종 마감일에서 여유일을 빼, 결과물을 미리 받아야 할 날을 자동으로 잡음",
+      "en": ""
+    },
+    {
+      "ko": "유형 단순화 — 할 일 종류를 '내 할 일'과 '맡긴 일' 두 가지로만 나눔",
+      "en": ""
+    },
+    {
+      "ko": "두 가지 경고 — 요청 후 답이 없을 때와 받을 날이 다가올 때를 나눠 알림",
+      "en": ""
+    },
+    {
+      "ko": "운영 비용 — 혼자 쓰는 규모에 맞춰 데이터를 GitHub 저장소에 보관해 무료로 운영",
+      "en": ""
+    }
+  ],
+  "solution": {
+    "ko": "요구사항과 화면 구성은 직접 정리하고, 구현은 Claude Code로 했습니다. 실제 업무에 쓰면서 필요한 기능을 덧붙여 가고 있습니다.",
+    "en": ""
+  },
+  "results": [],
+  "boundary": {
+    "ko": "",
+    "en": ""
+  },
+  "gallery": [
+    {
+      "src": "assets/uploads/todo-calendar/20261228083959-todo-1-home.jpg",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "홈 화면",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/todo-calendar/20261228084008-todo-2-outsourcing.jpg",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "맡긴 일 추가 (팔로업)",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/todo-calendar/20261228084035-todo-3-outsourcing-detail.jpg",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "업무 별 상세화면",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/todo-calendar/20261228084053-todo-4-setting.jpg",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "앱 설정",
+        "en": ""
+      }
+    }
+  ],
+  "links": [],
+  "sectionsOff": [],
+  "sectionTitles": {
+    "challenge": {
+      "ko": "배경",
+      "en": ""
+    },
+    "scope": {
+      "ko": "주요 기능",
+      "en": ""
+    },
+    "responsibilities": {
+      "ko": "설계 기준",
+      "en": ""
+    },
+    "solution": {
+      "ko": "AI 활용",
+      "en": ""
+    },
+    "results": {
+      "ko": "",
+      "en": ""
+    },
+    "boundary": {
+      "ko": "",
+      "en": ""
+    },
+    "gallery": {
+      "ko": "실제 화면",
+      "en": ""
+    },
+    "links": {
+      "ko": "",
+      "en": ""
+    }
+  }
+}
