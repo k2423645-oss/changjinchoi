@@ -1,6 +1,9 @@
 // 프로젝트 상세 (템플릿 하나로 모든 프로젝트를 그림)
 import { loadSite, loadIndex, loadTemplate, loadProject, getLang, t, has, esc, safeUrl, applyTheme, setMeta, renderHeader, renderFooter, previewBar, adminButton, reveal, fail, visibleProjects, isPreview } from './common.js';
 
+
+// 현장 기록에 보여 줄 최대 장수 (어드민 안내와 같은 값)
+export const GALLERY_MAX = { landscape: 4, portrait: 8 };
 export function renderProject(p, tpl, site, index) {
   const off = new Set(p.sectionsOff || []);
   const on = (k) => !off.has(k);
@@ -18,16 +21,12 @@ export function renderProject(p, tpl, site, index) {
 
   const list = (arr) => (arr || []).filter(has).map(x => `<p class="li">${esc(t(x))}</p>`).join('');
   const results = (p.results || []).filter(r => has(r.value) || has(r.label));
-  const gl = (p.gallery || []).filter(g => g.src && g.orientation !== 'portrait');
-  const gp = (p.gallery || []).filter(g => g.src && g.orientation === 'portrait');
-  // 영상 링크가 있는 사진은 누르면 새 탭에서 영상이 열리고, 없으면 크게 보기
-  const media = (g) => {
-    const url = safeUrl(g.video);
-    const link = /^https?:/i.test(url);
-    const img = `<img src="${esc(g.src)}" alt="${esc((t(g.caption) || t(p.title)) + (link ? (en ? ' — watch video' : ' — 영상 보기') : ''))}" loading="lazy"${link ? '' : ' data-zoom'}>`;
-    return link ? `<a class="g-link" href="${esc(url)}" target="_blank" rel="noopener">${img}</a>` : img;
-  };
-  const fig = (g) => `<figure>${media(g)}${has(g.caption) ? `<figcaption>${esc(t(g.caption))}</figcaption>` : ''}</figure>`;
+  // 현장 기록: 가로 최대 4장(한 번에 2장), 세로 최대 8장(한 번에 4장)을 슬라이드로
+  const gl = (p.gallery || []).filter(g => g.src && g.orientation !== 'portrait').slice(0, GALLERY_MAX.landscape);
+  const gp = (p.gallery || []).filter(g => g.src && g.orientation === 'portrait').slice(0, GALLERY_MAX.portrait);
+  const en0 = getLang() === 'en';
+  const slider = (cls, items) => `<div class="slider ${cls}"><div class="track" tabindex="0" aria-label="${en0 ? 'Gallery' : '사진 슬라이드'}">${items.map(fig).join('')}</div><div class="sl-ctl" hidden><button type="button" class="sl-prev" aria-label="${en0 ? 'Previous' : '이전 사진'}">←</button><span class="sl-count"></span><button type="button" class="sl-next" aria-label="${en0 ? 'Next' : '다음 사진'}">→</button></div></div>`;
+  const fig = (g) => `<figure><img src="${esc(g.src)}" alt="${esc(t(g.caption) || t(p.title))}" loading="lazy" data-zoom>${has(g.caption) ? `<figcaption>${esc(t(g.caption))}</figcaption>` : ''}</figure>`;
   const links = (p.links || []).filter(l => safeUrl(l.url));
 
   const vis = visibleProjects(index);
@@ -62,7 +61,7 @@ export function renderProject(p, tpl, site, index) {
   ${on('results') && results.length ? `
   <section class="wrap p-block reveal">
     <h2 class="k-label">${esc(title('results'))}</h2>
-    <div class="results">${results.map((r, k) => `<div class="r"><p class="n">${String(k + 1).padStart(2, '0')}</p><p class="v${t(r.value).trim().length > 7 ? ' long' : ''}">${esc(t(r.value))}</p><p class="l">${esc(t(r.label))}</p></div>`).join('')}</div>
+    <div class="results">${results.map((r, k) => `<div class="r"><p class="n">${String(k + 1).padStart(2, '0')}</p><p class="v">${esc(t(r.value))}</p><p class="l">${esc(t(r.label))}</p></div>`).join('')}</div>
   </section>` : ''}
 
   ${on('boundary') && has(p.boundary) ? `<section class="wrap p-sec reveal"><h2 class="k-label">${esc(title('boundary'))}</h2><p class="txt">${esc(t(p.boundary))}</p></section>` : ''}
@@ -70,8 +69,8 @@ export function renderProject(p, tpl, site, index) {
   ${on('gallery') && (gl.length || gp.length) ? `
   <section class="wrap p-block reveal">
     <h2 class="k-label">${esc(title('gallery'))}</h2>
-    ${gl.length ? `<div class="gallery-l">${gl.map(fig).join('')}</div>` : ''}
-    ${gp.length ? `<div class="gallery-p">${gp.map(fig).join('')}</div>` : ''}
+    ${gl.length ? slider('gallery-l', gl) : ''}
+    ${gp.length ? slider('gallery-p', gp) : ''}
   </section>` : ''}
 
   ${on('links') && links.length ? `
@@ -82,8 +81,33 @@ export function renderProject(p, tpl, site, index) {
 
   <nav class="wrap pn" aria-label="다른 프로젝트">
     ${prev ? `<a href="project.html?id=${encodeURIComponent(prev.id)}${pv}"><span class="small">← ${en ? 'Previous' : '이전 프로젝트'} ${String(i).padStart(2, '0')}</span><span class="big">${esc(t(prev.title))}</span></a>` : `<a href="work.html"><span class="small">←</span><span class="big">WORK</span></a>`}
-    ${next ? `<a href="project.html?id=${encodeURIComponent(next.id)}${pv}" style="text-align:right"><span class="small">${en ? 'Next' : '다음 프로젝트'} ${String(i + 2).padStart(2, '0')} →</span><span class="big">${esc(t(next.title))}</span></a>` : ''}
+    ${next ? `<a href="project.html?id=${encodeURIComponent(next.id)}${pv}" class="pn-next"><span class="small">${en ? 'Next' : '다음 프로젝트'} ${String(i + 2).padStart(2, '0')} →</span><span class="big">${esc(t(next.title))}</span></a>` : ''}
   </nav>`;
+}
+
+// 슬라이드: 화살표로 한 화면씩 넘기고, 휴대폰에서는 손가락으로 밀어 넘김
+function sliders(main) {
+  main.querySelectorAll('.slider').forEach(sl => {
+    const track = sl.querySelector('.track'), ctl = sl.querySelector('.sl-ctl');
+    const prev = sl.querySelector('.sl-prev'), next = sl.querySelector('.sl-next'), count = sl.querySelector('.sl-count');
+    const n = track.children.length;
+    const step = () => track.clientWidth + (parseFloat(getComputedStyle(track).columnGap) || 0);
+    const per = () => Math.max(1, parseInt(getComputedStyle(sl).getPropertyValue('--per')) || 1);
+    const update = () => {
+      const pages = Math.ceil(n / per());
+      ctl.hidden = pages <= 1;
+      const page = Math.min(pages, Math.round(track.scrollLeft / step()) + 1);
+      count.textContent = `${page} / ${pages}`;
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+    };
+    prev.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
+    next.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+    track.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); next.click(); } if (e.key === 'ArrowLeft') { e.preventDefault(); prev.click(); } });
+    let tm; track.addEventListener('scroll', () => { clearTimeout(tm); tm = setTimeout(update, 60); }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
 }
 
 function lightbox(main) {
@@ -128,6 +152,7 @@ async function main() {
     main.innerHTML = renderProject(p, tpl, site, index);
     reveal(main);
     lightbox(main);
+    sliders(main);
     adminButton(() => { location.href = 'admin.html#project=' + encodeURIComponent(id); }, '이 프로젝트 편집');
   } catch (e) { fail(e); }
 }

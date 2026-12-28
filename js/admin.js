@@ -229,6 +229,44 @@ function catOptions() {
   return [{ value: '', label: '— 분야 선택 —' }, ...(S.site.work?.categories || []).map(c => ({ value: c.id, label: c.label?.ko || c.id }))];
 }
 
+// 분야 고르기 + 그 자리에서 새 분야 만들기
+function categoryField(p) {
+  const wrap = h('div', { class: 'cat-field' });
+  const paint = () => {
+    wrap.replaceChildren();
+    const sel = selectInput(p, 'category', catOptions());
+    const box = h('div', { class: 'cat-new', hidden: true });
+    const nameKo = h('input', { type: 'text', placeholder: '분야 이름 (예: 웹·브랜딩)' });
+    const nameEn = h('input', { type: 'text', placeholder: '영문 이름 (선택, 예: Web & Branding)' });
+    const idIn = h('input', { type: 'text', placeholder: '주소용 id (선택, 영문 소문자·숫자·하이픈 / 비우면 자동)' });
+    const msg = h('p', { class: 'hint' });
+    const add = () => {
+      const ko = nameKo.value.trim();
+      if (!ko) { msg.textContent = '분야 이름을 적어 주세요.'; nameKo.focus(); return; }
+      const w = S.site.work ||= {};
+      const cats = w.categories ||= [];
+      if (cats.some(c => (c.label?.ko || '').trim() === ko)) { msg.textContent = '같은 이름의 분야가 이미 있습니다. 목록에서 골라 주세요.'; return; }
+      let id = idIn.value.trim().toLowerCase();
+      if (id && !ID_RE.test(id)) { msg.textContent = 'id는 영문 소문자·숫자·하이픈(-)만 쓸 수 있습니다.'; idIn.focus(); return; }
+      if (!id) { let n = cats.length + 1; do { id = `cat-${n++}`; } while (cats.some(c => c.id === id)); }
+      if (cats.some(c => c.id === id)) { msg.textContent = `id '${id}'는 이미 쓰이고 있습니다.`; idIn.focus(); return; }
+      cats.push({ id, label: { ko, en: nameEn.value.trim() } });
+      p.category = id;
+      touch();
+      paint();
+    };
+    box.append(nameKo, nameEn, idIn, msg,
+      h('div', { class: 'cat-actions' },
+        h('button', { type: 'button', class: 'small', text: '취소', onclick: () => { box.hidden = true; openBtn.hidden = false; } }),
+        h('button', { type: 'button', class: 'small primary', text: '분야 추가', onclick: add })));
+    [nameKo, nameEn, idIn].forEach(i => i.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); add(); } }));
+    const openBtn = h('button', { type: 'button', class: 'small', text: '+ 새 분야', onclick: () => { box.hidden = false; openBtn.hidden = true; nameKo.focus(); } });
+    wrap.append(h('div', { class: 'cat-row' }, sel, openBtn), box);
+  };
+  paint();
+  return wrap;
+}
+
 function viewWork() {
   const w = S.site.work ||= {};
   const list = h('div', { class: 'plist' });
@@ -310,7 +348,7 @@ function projectForm(p, { isTemplate = false, isNew = false, key } = {}) {
       h('div', { class: 'group' }, boolInput(p, 'published', '사이트에 게시 (끄면 초안)'), boolInput(p, 'featured', 'ABOUT의 대표 작업에 표시')),
       field('제목', i18nInput(p, 'title')),
       field('한 줄 요약', i18nInput(p, 'summary', { area: true }), '목록과 상세 상단에 보입니다. 60자 이내 권장.'),
-      field('분야', selectInput(p, 'category', catOptions())),
+      field('분야', categoryField(p), '목록에 맞는 분야가 없으면 \'+ 새 분야\'로 바로 만들 수 있습니다. 이름·순서는 WORK 탭의 \'분야(필터 탭)\'에서 고칩니다.'),
       field('연도', textInput(p, 'year', { ph: '2025 또는 2022 — 2026' })),
       field('역할 태그', i18nList(p, 'tags', { addLabel: '태그', ph: '행사 운영' }), '1~3개 권장. 목록 오른쪽에 보입니다.'),
       field('커버 이미지', imageInput(p, 'cover', folder), '상세 상단 대표 이미지이자, 목록에서 마우스를 올렸을 때 뜨는 이미지입니다.')));
@@ -331,11 +369,10 @@ function projectForm(p, { isTemplate = false, isNew = false, key } = {}) {
   out.push(sectionBlock(p, 'solution', '해결', field('내용', i18nInput(p, 'solution', { area: true })), opt));
   out.push(sectionBlock(p, 'results', '결과', listInput(p, 'results', (arr, i) => h('div', { class: 'group' }, field('숫자', i18nInput(arr[i], 'value', { ph: '150명' })), field('설명', i18nInput(arr[i], 'label'))), () => ({ value: I(), label: I() }), { addLabel: '결과' }), opt));
   out.push(sectionBlock(p, 'boundary', '맡지 않은 일', field('내용', i18nInput(p, 'boundary', { area: true })), opt));
-  out.push(sectionBlock(p, 'gallery', '현장 기록 (사진·영상)', listInput(p, 'gallery', (arr, i) => h('div', { class: 'group' },
+  out.push(sectionBlock(p, 'gallery', '현장 기록 (사진)', h('div', { class: 'group' }, h('p', { class: 'notice' }, '가로 사진은 최대 4장(한 번에 2장), 세로 사진은 최대 8장(한 번에 4장)까지 슬라이드로 보입니다. 가로는 1920×1080, 세로는 1080×1920 비율로 올리면 잘리지 않습니다.'), listInput(p, 'gallery', (arr, i) => h('div', { class: 'group' },
     field('이미지', imageInput(arr[i], 'src', folder)),
-    field('방향', selectInput(arr[i], 'orientation', [{ value: 'landscape', label: '가로 (2개씩)' }, { value: 'portrait', label: '세로 · 쇼츠 캡처 (4개씩)' }])),
-    field('영상 링크 (선택)', textInput(arr[i], 'video', { ph: 'https://youtu.be/…' }), '유튜브 주소를 넣으면 사진을 눌렀을 때 새 탭에서 영상이 열립니다. 비우면 사진 크게 보기로 동작합니다.'),
-    field('캡션', i18nInput(arr[i], 'caption'))), () => ({ src: '', orientation: 'landscape', video: '', caption: I() }), { addLabel: '사진' }), opt));
+    field('방향', selectInput(arr[i], 'orientation', [{ value: 'landscape', label: '가로 16:9 (한 번에 2장 · 최대 4장)' }, { value: 'portrait', label: '세로 9:16 · 쇼츠 캡처 (한 번에 4장 · 최대 8장)' }])),
+    field('캡션', i18nInput(arr[i], 'caption'))), () => ({ src: '', orientation: 'landscape', caption: I() }), { addLabel: '사진' })), opt));
   out.push(sectionBlock(p, 'links', '링크', listInput(p, 'links', (arr, i) => h('div', { class: 'group' }, field('버튼 이름', i18nInput(arr[i], 'label', { ph: '대회 영상 보기' })), field('주소', textInput(arr[i], 'url', { ph: 'https://…' }))), () => ({ label: I(), url: '' }), { addLabel: '링크' }), opt));
   return out;
 }
@@ -440,6 +477,10 @@ function validate() {
     ids.set(p.id, true);
     if (!p.title?.ko?.trim()) errs.push(`${p.id || '새 페이지'}: 제목(한글)이 비어 있습니다`);
     if (!p.category) errs.push(`${name}: 분야를 골라 주세요`);
+    const gal = (p.gallery || []).filter(g => g.src);
+    const nL = gal.filter(g => g.orientation !== 'portrait').length, nP = gal.length - nL;
+    if (nL > 4) errs.push(`${name}: 현장 기록 가로 사진은 4장까지입니다 (지금 ${nL}장)`);
+    if (nP > 8) errs.push(`${name}: 현장 기록 세로 사진은 8장까지입니다 (지금 ${nP}장)`);
     if (!String(p.year || '').trim()) errs.push(`${name}: 연도가 비어 있습니다`);
   }
   for (const c of S.site.work?.categories || []) if (!ID_RE.test(c.id || '')) errs.push(`분야 id '${c.id || ''}'는 영문 소문자·숫자·하이픈만 쓸 수 있습니다`);
@@ -520,7 +561,7 @@ function rerender() {
   const nodes = r.startsWith('project=') ? viewProject(decodeURIComponent(r.slice(8))) : (views[r] || viewBasic)();
   $('#panel').replaceChildren(...nodes);
 }
-window.addEventListener('hashchange', () => { S.route = location.hash.slice(1) || 'basic'; rerender(); window.scrollTo(0, 0); });
+window.addEventListener('hashchange', () => { S.route = location.hash.slice(1) || 'basic'; if (!S.site) return; rerender(); window.scrollTo(0, 0); });
 
 // ───────── 불러오기·로그인 ─────────
 async function loadAll() {
