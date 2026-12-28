@@ -249,6 +249,6 @@ figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
 .featured-list .work-row[hidden] { display: none; }
 .featured-expand { display: block; width: 100%; margin-top: 16px; padding: 14px; border: 1px solid var(--ink); border-radius: 999px; background: transparent; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
 .featured-expand[hidden] { display: none; }
-.featured-all { display: inline-block; margin-top: 32px; font-size: 18px; font-weight: 750; border-bottom: 2px solid var(--accent); padding-bottom: 4px; transition: color .2s; }
+.featured-all { display: table; margin-left: auto; margin-top: 32px; font-size: 18px; font-weight: 750; border-bottom: 2px solid var(--accent); padding-bottom: 4px; transition: color .2s; }
 .featured-all:hover { color: var(--accent); }
 .featured-list .work-row:not([hidden]):has(+ .work-row[hidden]) { border-bottom: 1px solid var(--rule); }
