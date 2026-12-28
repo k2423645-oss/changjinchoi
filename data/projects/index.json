@@ -51,6 +51,36 @@
         }
       ],
       "cover": "assets/uploads/lesson-manager/20261226162210-ukulele-lesson.png"
+    },
+    {
+      "id": "aeyl-homepage",
+      "published": false,
+      "featured": true,
+      "title": {
+        "ko": "에일뮤직 홈페이지 개발",
+        "en": ""
+      },
+      "summary": {
+        "ko": "회사와 아티스트를 소개하는 첫 공식 창구 개발",
+        "en": ""
+      },
+      "category": "content",
+      "year": "2021 — 2026",
+      "tags": [
+        {
+          "ko": "홈페이지 개발",
+          "en": ""
+        },
+        {
+          "ko": "홈페이지 유지·보수",
+          "en": ""
+        },
+        {
+          "ko": "WordPress",
+          "en": ""
+        }
+      ],
+      "cover": ""
     }
   ]
 }
