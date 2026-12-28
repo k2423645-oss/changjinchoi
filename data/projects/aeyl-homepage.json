@@ -1,6 +1,6 @@
 {
   "id": "aeyl-homepage",
-  "published": false,
+  "published": true,
   "featured": true,
   "title": {
     "ko": "에일뮤직 홈페이지 개발",
