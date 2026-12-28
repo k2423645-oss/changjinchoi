@@ -10,7 +10,7 @@
     },
     "accent": "#F0501A",
     "defaultLang": "ko",
-    "showLangToggle": true
+    "showLangToggle": false
   },
   "profile": {
     "name": {
