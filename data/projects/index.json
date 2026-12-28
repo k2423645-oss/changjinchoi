@@ -1,32 +1,6 @@
 {
   "projects": [
     {
-      "id": "lesson-manager",
-      "published": true,
-      "featured": true,
-      "title": {
-        "ko": "우쿨렐레 레슨 관리 어플",
-        "en": ""
-      },
-      "summary": {
-        "ko": "일정·수업일지·악보를 한곳에서 보는 레슨 관리 어플 개발",
-        "en": ""
-      },
-      "category": "web-app",
-      "year": "2026",
-      "tags": [
-        {
-          "ko": "AI 활용",
-          "en": ""
-        },
-        {
-          "ko": "바이브코딩",
-          "en": ""
-        }
-      ],
-      "cover": "assets/uploads/lesson-manager/20261226162210-ukulele-lesson.png"
-    },
-    {
       "id": "aeyl-homepage",
       "published": true,
       "featured": true,
@@ -79,30 +53,30 @@
       "cover": "assets/uploads/beatbox-inside/20261228075836-1-home.jpg"
     },
     {
-      "id": "kbc-2025",
+      "id": "lesson-manager",
       "published": true,
       "featured": true,
       "title": {
-        "ko": "코리아 비트박스 챔피언쉽 (22 - 25)",
-        "en": "Korea Beatbox Championship"
-      },
-      "summary": {
-        "ko": "한국 비트박스 챔피언 선발전",
+        "ko": "우쿨렐레 레슨 관리 어플",
         "en": ""
       },
-      "category": "event",
-      "year": "2025",
+      "summary": {
+        "ko": "일정·수업일지·악보를 한곳에서 보는 레슨 관리 어플 개발",
+        "en": ""
+      },
+      "category": "web-app",
+      "year": "2026",
       "tags": [
         {
-          "ko": "행사 운영",
-          "en": "Event ops"
+          "ko": "AI 활용",
+          "en": ""
         },
         {
-          "ko": "예산",
-          "en": "Budget"
+          "ko": "바이브코딩",
+          "en": ""
         }
       ],
-      "cover": "assets/uploads/kbc-2025/20261218072331-kbc-2025-photo-audience-group-1920-1080.jpg"
+      "cover": "assets/uploads/lesson-manager/20261226162210-ukulele-lesson.png"
     },
     {
       "id": "todo-calendar",
@@ -129,6 +103,32 @@
         }
       ],
       "cover": "assets/uploads/todo-calendar/20261228083602-todo-1-home.jpg"
+    },
+    {
+      "id": "kbc-2025",
+      "published": true,
+      "featured": true,
+      "title": {
+        "ko": "코리아 비트박스 챔피언쉽 (22 - 25)",
+        "en": "Korea Beatbox Championship"
+      },
+      "summary": {
+        "ko": "한국 비트박스 챔피언 선발전",
+        "en": ""
+      },
+      "category": "event",
+      "year": "2025",
+      "tags": [
+        {
+          "ko": "행사 운영",
+          "en": "Event ops"
+        },
+        {
+          "ko": "예산",
+          "en": "Budget"
+        }
+      ],
+      "cover": "assets/uploads/kbc-2025/20261218072331-kbc-2025-photo-audience-group-1920-1080.jpg"
     }
   ]
 }
