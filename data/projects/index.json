@@ -64,7 +64,7 @@
         "ko": "회사와 아티스트를 소개하는 첫 공식 창구 개발",
         "en": ""
       },
-      "category": "content",
+      "category": "web-app",
       "year": "2021 — 2026",
       "tags": [
         {
@@ -80,7 +80,7 @@
           "en": ""
         }
       ],
-      "cover": ""
+      "cover": "assets/uploads/aeyl-homepage/20261228071846-1-about.png"
     }
   ]
 }

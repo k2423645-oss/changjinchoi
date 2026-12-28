@@ -10,7 +10,7 @@
     "ko": "회사와 아티스트를 소개하는 첫 공식 창구 개발",
     "en": ""
   },
-  "category": "content",
+  "category": "web-app",
   "year": "2021 — 2026",
   "tags": [
     {
@@ -26,7 +26,7 @@
       "en": ""
     }
   ],
-  "cover": "",
+  "cover": "assets/uploads/aeyl-homepage/20261228071846-1-about.png",
   "meta": {
     "client": {
       "ko": "AEYL MUSIC",
@@ -139,11 +139,35 @@
   },
   "gallery": [
     {
-      "src": "",
+      "src": "assets/uploads/aeyl-homepage/20261228071739-1-about.png",
       "orientation": "landscape",
       "video": "",
       "caption": {
-        "ko": "",
+        "ko": "HOME",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/aeyl-homepage/20261228071828-4-contact.png",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "CONTACT",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/aeyl-homepage/20261228071755-2-discography.png",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "DISCOGRAPHY (현재 비공개)",
+        "en": ""
+      }
+    },
+    {
+      "src": "assets/uploads/aeyl-homepage/20261228071812-3-discography-7uk.png",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "ALBUMS (현재 비공개)",
         "en": ""
       }
     }
