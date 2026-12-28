@@ -137,7 +137,9 @@
     }
   ],
   "links": [],
-  "sectionsOff": [],
+  "sectionsOff": [
+    "links"
+  ],
   "sectionTitles": {
     "challenge": {
       "ko": "배경",
