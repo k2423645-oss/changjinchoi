@@ -38,7 +38,8 @@ p, h1, h2, h3 { margin: 0; }
 .section + .section.ruled, .ruled { border-top: 1px solid var(--rule); }
 .h-section { font-size: 48px; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 40px; }
 .label { font-size: 14px; color: var(--muted); }
-.k-label { font-size: 14px; font-weight: 800; letter-spacing: 0.04em; }
+/* 상세 페이지 섹션 제목: 하단 이전/다음 프로젝트 제목(.pn .big)과 같은 크기 */
+.k-label { font-size: 26px; line-height: 1.3; font-weight: 750; letter-spacing: -0.02em; }
 .dot { color: var(--accent); }
 
 /* ABOUT */
@@ -230,6 +231,7 @@ figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
   .slider.gallery-p { --per: 2; }
   .pn .small { font-size: 14px; }
   .pn .big { font-size: 20px; }
+  .k-label { font-size: 20px; }
   .pn a { gap: 6px; }
   .f-cols { gap: 40px; }
   .cover-float { display: none; }
