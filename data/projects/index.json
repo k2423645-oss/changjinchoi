@@ -1,6 +1,36 @@
 {
   "projects": [
     {
+      "id": "beatpellahouse-youtube",
+      "published": true,
+      "featured": true,
+      "title": {
+        "ko": "비트펠라하우스 유튜브 채널 운영",
+        "en": "BEATPELLA HOUSE YouTube"
+      },
+      "summary": {
+        "ko": "숏폼을 기반으로 성장한 비트박스 크루의 유튜브 채널 운영 ",
+        "en": ""
+      },
+      "category": "content",
+      "year": "2022 — 2026",
+      "tags": [
+        {
+          "ko": "채널 운영",
+          "en": ""
+        },
+        {
+          "ko": "데이터 분석",
+          "en": ""
+        },
+        {
+          "ko": "콘텐츠 기획",
+          "en": ""
+        }
+      ],
+      "cover": "assets/uploads/beatpellahouse-youtube/20261229085546-1-youtube-home.jpg"
+    },
+    {
       "id": "aeyl-homepage",
       "published": true,
       "featured": true,
@@ -133,36 +163,6 @@
         }
       ],
       "cover": "assets/uploads/kbc-2025/20261218072331-kbc-2025-photo-audience-group-1920-1080.jpg"
-    },
-    {
-      "id": "beatpellahouse-youtube",
-      "published": true,
-      "featured": true,
-      "title": {
-        "ko": "비트펠라하우스 유튜브 채널 운영",
-        "en": "BEATPELLA HOUSE YouTube"
-      },
-      "summary": {
-        "ko": "숏폼을 기반으로 성장한 비트박스 크루의 유튜브 채널 운영 ",
-        "en": ""
-      },
-      "category": "content",
-      "year": "2022 — 2026",
-      "tags": [
-        {
-          "ko": "채널 운영",
-          "en": ""
-        },
-        {
-          "ko": "데이터 분석",
-          "en": ""
-        },
-        {
-          "ko": "콘텐츠 기획",
-          "en": ""
-        }
-      ],
-      "cover": "assets/uploads/beatpellahouse-youtube/20261229085546-1-youtube-home.jpg"
     }
   ]
 }
