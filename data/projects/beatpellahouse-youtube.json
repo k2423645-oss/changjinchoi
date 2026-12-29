@@ -1,0 +1,208 @@
+{
+  "id": "beatpellahouse-youtube",
+  "published": true,
+  "featured": true,
+  "title": {
+    "ko": "비트펠라하우스 유튜브 채널 운영",
+    "en": "BEATPELLA HOUSE YouTube"
+  },
+  "summary": {
+    "ko": "숏폼을 기반으로 성장한 비트박스 크루의 유튜브 채널 운영 ",
+    "en": ""
+  },
+  "category": "content",
+  "year": "2022 — 2026",
+  "tags": [
+    {
+      "ko": "채널 운영",
+      "en": ""
+    },
+    {
+      "ko": "데이터 분석",
+      "en": ""
+    },
+    {
+      "ko": "콘텐츠 기획",
+      "en": ""
+    }
+  ],
+  "cover": "assets/uploads/beatpellahouse-youtube/20261229085546-1-youtube-home.jpg",
+  "meta": {
+    "client": {
+      "ko": "AEYL MUSIC",
+      "en": "AEYL MUSIC"
+    },
+    "industry": {
+      "ko": "",
+      "en": ""
+    },
+    "period": {
+      "ko": "2022 — 2026",
+      "en": ""
+    },
+    "role": {
+      "ko": "채널 운영 PM (데이터 분석 · 공개 전략)",
+      "en": ""
+    },
+    "contribution": {
+      "ko": "",
+      "en": ""
+    },
+    "platform": {
+      "ko": "YouTube",
+      "en": ""
+    }
+  },
+  "statement": {
+    "ko": "숏폼의 가능성에서 출발해, 매주 데이터로 방향을 잡으며 760만 채널로 함께 키웠습니다.",
+    "en": ""
+  },
+  "challenge": {
+    "ko": "틱톡을 먼저 운영하며 숏폼이 얼마나 빠르게 퍼지는지 확인했습니다. 짧은 시간에 놀라움을 주는 비트박스와도 잘 맞았습니다. 이 경험을 바탕으로 유튜브도 쇼츠를 중심에 두기로 했고, 데이터를 분석해 무엇을 언제 어떻게 공개할지 정리했습니다.",
+    "en": ""
+  },
+  "scope": [
+    {
+      "ko": "데이터 분석 — 포맷별 성과와 반응이 좋았던 이유 정리",
+      "en": ""
+    },
+    {
+      "ko": "공개 전략 — 콘텐츠 순서와 일정, 제목·캡션 방향 설정",
+      "en": ""
+    },
+    {
+      "ko": "데이터 리포팅 — 분석 결과를 공유하고 다음 주 운영 방향 논의",
+      "en": ""
+    },
+    {
+      "ko": "협업 콘텐츠 — 협업 아티스트에 맞춘 콘텐츠 기획, 공개 일정과 캡션 설계",
+      "en": ""
+    },
+    {
+      "ko": "협업 문서 — 일정과 문구, 진행 상황을 함께 보는 공동 문서 체계 구축",
+      "en": ""
+    }
+  ],
+  "responsibilities": [
+    {
+      "ko": "잘되는 포맷은 시리즈로 — 원곡에서 비트박스로 바뀌는 구조를 고정하고 곡만 바꿔 25편 공개, 누적 3,500만 회",
+      "en": ""
+    },
+    {
+      "ko": "콘텐츠를 맞는 채널로 — 34만 회에 머문 영상을 검색 유입을 근거로 Yella.E 채널에 재편성, 1.9억 회 기록",
+      "en": ""
+    },
+    {
+      "ko": "제목·캡션은 같은 기준으로 — 콘텐츠의 포맷별 기준을 정해 하루 10분 걸리던 업로딩을 1~2분으로 단축",
+      "en": ""
+    },
+    {
+      "ko": "성과는 한 화면에서 — AI를 활용해 주·월별 성과와 이유를 보는 대시보드를 2~3일 만에 제작",
+      "en": ""
+    }
+  ],
+  "solution": {
+    "ko": "",
+    "en": ""
+  },
+  "results": [
+    {
+      "value": {
+        "ko": "760만 +",
+        "en": ""
+      },
+      "label": {
+        "ko": "채널 구독자",
+        "en": ""
+      }
+    },
+    {
+      "value": {
+        "ko": "60억 +",
+        "en": ""
+      },
+      "label": {
+        "ko": "누적 조회수",
+        "en": ""
+      }
+    },
+    {
+      "value": {
+        "ko": "1억 +",
+        "en": ""
+      },
+      "label": {
+        "ko": "주간 최고 조회수",
+        "en": ""
+      }
+    },
+    {
+      "value": {
+        "ko": "2,500 +",
+        "en": ""
+      },
+      "label": {
+        "ko": "공개한 콘텐츠 수",
+        "en": ""
+      }
+    }
+  ],
+  "boundary": {
+    "ko": "",
+    "en": ""
+  },
+  "gallery": [
+    {
+      "src": "assets/uploads/beatpellahouse-youtube/20261229085540-1-youtube-home.jpg",
+      "orientation": "landscape",
+      "caption": {
+        "ko": "",
+        "en": ""
+      }
+    }
+  ],
+  "links": [
+    {
+      "label": {
+        "ko": "비트펠라하우스 유튜브 채널",
+        "en": ""
+      },
+      "url": "https://www.youtube.com/@beatpellahouse"
+    }
+  ],
+  "sectionsOff": [],
+  "sectionTitles": {
+    "challenge": {
+      "ko": "배경",
+      "en": ""
+    },
+    "scope": {
+      "ko": "맡은 일",
+      "en": ""
+    },
+    "responsibilities": {
+      "ko": "데이터로 정한 것",
+      "en": ""
+    },
+    "solution": {
+      "ko": "",
+      "en": ""
+    },
+    "results": {
+      "ko": "",
+      "en": ""
+    },
+    "boundary": {
+      "ko": "",
+      "en": ""
+    },
+    "gallery": {
+      "ko": "실제 화면",
+      "en": ""
+    },
+    "links": {
+      "ko": "",
+      "en": ""
+    }
+  }
+}
